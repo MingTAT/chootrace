@@ -1,0 +1,11 @@
+sequenceDiagram
+  participant UI as Reader
+  participant Bot as Assistant
+  participant DB as Vector DB
+  participant LLM as Model
+  UI->>Bot: When is the last train?
+  Bot->>DB: Search the timetable
+  DB-->>Bot: Page 8, Sunday service
+  Bot->>LLM: Answer with the source
+  LLM-->>Bot: 22:15, page 8
+  Bot-->>UI: Last train at 22:15

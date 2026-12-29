@@ -1,0 +1,4 @@
+flowchart LR
+  Dev[Developer] -->|Push| Repo[Git]
+  Repo -->|Build| CI[Runner] -->|Test| Suite[Tests]
+  Suite -->|Pass| Ship[Deploy] -->|Publish| Web[Website]

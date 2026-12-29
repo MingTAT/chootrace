@@ -1,0 +1,8 @@
+sequenceDiagram
+  Browser->>API: GET /cats/17
+  API->>Cache: Look up cat 17
+  Cache-->>API: Cache miss
+  API->>DB: Read the record
+  DB-->>API: Mochi
+  API->>Cache: Store for 60 seconds
+  API-->>Browser: 200 OK · Mochi

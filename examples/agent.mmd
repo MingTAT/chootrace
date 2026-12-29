@@ -1,0 +1,9 @@
+sequenceDiagram
+  You->>Agent: Fix the failing test
+  Agent->>Model: Plan a small change
+  Model-->>Agent: Patch one file
+  Agent->>Editor: Apply the patch
+  Editor-->>Agent: Saved
+  Agent->>Tests: Run the suite
+  Tests-->>Agent: 42 passed
+  Agent-->>You: Ready for review

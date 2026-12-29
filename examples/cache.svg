@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="665" viewBox="0 0 1200 665" role="img" font-family="system-ui, sans-serif" font-weight="700">
+    <title>Browser · API · Cache · DB</title>
+    <desc>1. Browser → API  GET /cats/17
+2. API → Cache  Look up cat 17
+3. Cache → API  Cache miss
+4. API → DB  Read the record
+5. DB → API  Mochi
+6. API → Cache  Store for 60 seconds
+7. API → Browser  200 OK · Mochi</desc>
+    <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#122142"/><stop offset="1" stop-color="#765c99"/>
+    </linearGradient>
+    <g id="cloud" fill="#605c8d">
+      <path d="M0 0Q-4-9 17-10Q25-26 42-20C60-51 94-41 101-17Q119-23 129-9Q153-9 148 0Z"/>
+      <path d="M96 6h68q8 0 0 4H96q-8 0 0-4M-21-6H-6v4h-15z"/>
+    </g>
+    <g id="peak">
+      <path fill="#373f71" d="M-175 0-86-68-71-64-10-135Q0-145 10-135L66-74 81-79 183 0Z"/>
+      <path fill="#262e57" d="M0-140 66-74 81-79 183 0 85 0 26-65 46-24-7-97Z"/>
+      <path fill="#acadd9" d="M-52-86-9-135Q0-145 10-135L54-87 24-101 17-90-3-113-18-90-23-102Z"/>
+    </g>
+    <g id="pine" stroke="#192f3b" stroke-linejoin="round" stroke-width="2.1">
+      <ellipse cy="1" rx="20" ry="5" fill="#1c3e56" stroke="none"/>
+      <path d="M-3-22H3V0H-3Z" fill="#a27150"/>
+      <path d="M0-59-14-34H-9L-19-17H-13L-22-7H22L13-17H19L9-34H14Z" fill="#173f4e"/>
+      <path d="M0-56-12-35H-6L-16-18H-10L-18-9H0L-5-21H1L-4-36H1Z" stroke="none" fill="#317062"/>
+    </g>
+    <g id="oak">
+      <ellipse rx="24" ry="6" fill="#1c3e56"/>
+      <path d="M-3-27H3V0H-3Z" stroke="#192f3b" stroke-width="2" fill="#ad7450"/>
+      <path d="M-4-11Q-29-11-22-31Q-26-46-11-47Q-2-65 14-50Q29-47 21-33Q31-17 13-13Z" stroke="#192f3b" stroke-width="2.3" fill="#2c776b"/>
+      <path d="M-19-30Q-24-45-10-45Q1-62 11-49Q19-45 12-39Q5-35 3-30Q-5-22-8-32Q-15-23-19-30" fill="#60b09a"/>
+      <path d="M0-12V-26M0-16 10-26M0-20-8-26" stroke="#192f3b" stroke-width="2" fill="none"/>
+    </g>
+    <g id="tuft" stroke="#1c3e56" stroke-width="3" stroke-linecap="round">
+      <path d="M-5 0-8-4M0-2 1-8M5 0 8-3"/>
+    </g>
+    <g id="flowers"><use xlink:href="#tuft"/><circle cx="1" cy="-8" r="3.3" fill="#ffe183"/><circle cx="-8" cy="-4" r="2.5" fill="#ff8056"/></g>
+    <path id="ripple" d="M-24 0H5M14 0H18M-8 6H32" fill="none" stroke="#605c8d" stroke-width="3.5" stroke-linecap="round" opacity=".77"/>
+    <path id="bird" d="M0 0q8-1 12 6q3-7 12-7" stroke="#192f3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path id="star" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z" fill="#ffeaba"/>
+  </defs><rect width="1200" height="214" fill="url(#sky)"/>
+    <circle cx="912" cy="75" r="60" fill="#fff2c7" opacity=".18"/>
+    <circle cx="912" cy="75" r="40" fill="#fff2c7"/>
+<use xlink:href="#star" transform="translate(704 38) scale(0.98)"/><use xlink:href="#star" transform="translate(955 18) scale(0.48)"/><use xlink:href="#star" transform="translate(1043 77) scale(0.48)"/><use xlink:href="#star" transform="translate(1 118) scale(0.98)"/><use xlink:href="#star" transform="translate(464 72) scale(0.48)"/><use xlink:href="#star" transform="translate(1158 113) scale(0.48)"/><use xlink:href="#star" transform="translate(836 46) scale(0.98)"/><use xlink:href="#star" transform="translate(497 121) scale(0.48)"/><use xlink:href="#star" transform="translate(191 7) scale(0.48)"/><use xlink:href="#star" transform="translate(365 41) scale(0.98)"/><use xlink:href="#star" transform="translate(321 47) scale(0.48)"/><use xlink:href="#star" transform="translate(349 10) scale(0.48)"/><use xlink:href="#star" transform="translate(168 93) scale(0.98)"/><use xlink:href="#star" transform="translate(930 7) scale(0.48)"/><use xlink:href="#star" transform="translate(672 26) scale(0.48)"/><use xlink:href="#star" transform="translate(644 35) scale(0.98)"/><use xlink:href="#star" transform="translate(246 78) scale(0.48)"/><use xlink:href="#star" transform="translate(261 111) scale(0.48)"/><use xlink:href="#star" transform="translate(1143 37) scale(0.98)"/><use xlink:href="#star" transform="translate(207 2) scale(0.48)"/><use xlink:href="#star" transform="translate(488 43) scale(0.48)"/><use xlink:href="#star" transform="translate(552 134) scale(0.98)"/><use xlink:href="#star" transform="translate(44 50) scale(0.48)"/><use xlink:href="#star" transform="translate(1168 21) scale(0.48)"/><use xlink:href="#star" transform="translate(679 86) scale(0.98)"/><use xlink:href="#star" transform="translate(1195 62) scale(0.48)"/><use xlink:href="#star" transform="translate(598 7) scale(0.48)"/><use xlink:href="#star" transform="translate(813 41) scale(0.98)"/><use xlink:href="#star" transform="translate(1120 115) scale(0.48)"/><use xlink:href="#star" transform="translate(262 98) scale(0.48)"/><use xlink:href="#star" transform="translate(62 127) scale(0.98)"/><use xlink:href="#star" transform="translate(902 124) scale(0.48)"/><use xlink:href="#star" transform="translate(1092 46) scale(0.48)"/><use xlink:href="#star" transform="translate(262 15) scale(0.98)"/><use xlink:href="#star" transform="translate(537 75) scale(0.48)"/><use xlink:href="#star" transform="translate(866 70) scale(0.48)"/><use xlink:href="#star" transform="translate(994 105) scale(0.98)"/><use xlink:href="#star" transform="translate(179 93) scale(0.48)"/><use xlink:href="#star" transform="translate(638 56) scale(0.48)"/><use xlink:href="#star" transform="translate(78 58) scale(0.98)"/><use xlink:href="#star" transform="translate(960 127) scale(0.48)"/><use xlink:href="#star" transform="translate(174 0) scale(0.48)"/><use xlink:href="#star" transform="translate(451 67) scale(0.98)"/><use xlink:href="#star" transform="translate(798 77) scale(0.48)"/><use xlink:href="#star" transform="translate(748 91) scale(0.48)"/><use xlink:href="#star" transform="translate(975 100) scale(0.98)"/>
+    <use xlink:href="#cloud" transform="translate(60 78) scale(1.1)"/><use xlink:href="#cloud" transform="translate(456 53) scale(0.76)"/><use xlink:href="#cloud" transform="translate(972 97) scale(1.27)"/>
+    <path d="M0 165q80 -65 160 0q80 -87 160 0q80 -95 160 0q80 -82 160 0q80 -88 160 0q80 -64 160 0q80 -50 160 0q80 -107 160 0V225H0Z" fill="#504e84"/>
+    <use xlink:href="#peak" transform="translate(22 187) scale(0.86)"/><use xlink:href="#peak" transform="translate(217 187) scale(1.09)"/><use xlink:href="#peak" transform="translate(412 187) scale(0.69)"/><use xlink:href="#peak" transform="translate(607 187) scale(0.92)"/><use xlink:href="#peak" transform="translate(802 187) scale(0.5)"/><use xlink:href="#peak" transform="translate(997 187) scale(0.81)"/><use xlink:href="#peak" transform="translate(1192 187) scale(1.18)"/><use xlink:href="#peak" transform="translate(1387 187) scale(0.86)"/>
+    <use xlink:href="#cloud" transform="translate(204 122) scale(0.6)"/><use xlink:href="#cloud" transform="translate(612 114) scale(0.94)"/>
+
+    <path d="M0 176q80 -64 160 0q80 -35 160 0q80 -60 160 0q80 -64 160 0q80 -33 160 0q80 -60 160 0q80 -56 160 0q80 -44 160 0V225H0Z" fill="#375b71"/><path d="M0 186q80 -36 160 0q80 -35 160 0q80 -17 160 0q80 -32 160 0q80 -17 160 0q80 -30 160 0q80 -34 160 0q80 -34 160 0V225H0Z" fill="#213957"/>
+    <rect y="188" width="1200" height="380" fill="#336578"/>
+    <path d="M0 196Q216 164 480 192T1200 188V237Q888 207 444 232T0 240Z" fill="#41768a"/>
+    <path d="M0 305Q192 409 552 316T1200 355V397Q936 307 624 415T0 349Z" fill="#2a536b"/>
+    <path d="M0 508Q252 440 480 499T1200 441V567H0Z" fill="#41768a"/><ellipse cx="10" cy="281" rx="25" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(222 388) scale(0.8)"/><use xlink:href="#tuft" transform="translate(475 298) scale(1)"/><ellipse cx="1166" cy="328" rx="55" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(509 459) scale(0.8)"/><use xlink:href="#flowers" transform="translate(57 282) scale(1)"/><ellipse cx="914" cy="518" rx="38" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(514 209) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1086 333) scale(1)"/><ellipse cx="769" cy="398" rx="24" ry="4" fill="#2a536b"/><use xlink:href="#flowers" transform="translate(195 421) scale(0.8)"/><use xlink:href="#tuft" transform="translate(949 545) scale(1)"/><ellipse cx="906" cy="372" rx="29" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(805 212) scale(0.8)"/><use xlink:href="#tuft" transform="translate(660 479) scale(1)"/><ellipse cx="435" cy="453" rx="24" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(814 363) scale(0.8)"/><use xlink:href="#tuft" transform="translate(328 265) scale(1)"/><ellipse cx="981" cy="370" rx="29" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(465 532) scale(0.8)"/><use xlink:href="#flowers" transform="translate(1059 548) scale(1)"/><ellipse cx="145" cy="428" rx="41" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(160 554) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1151 418) scale(1)"/><ellipse cx="1115" cy="325" rx="34" ry="4" fill="#2a536b"/><use xlink:href="#flowers" transform="translate(753 254) scale(0.8)"/><use xlink:href="#tuft" transform="translate(908 387) scale(1)"/><ellipse cx="467" cy="397" rx="33" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(516 231) scale(0.8)"/><use xlink:href="#tuft" transform="translate(28 352) scale(1)"/><ellipse cx="646" cy="275" rx="48" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(51 535) scale(0.8)"/><use xlink:href="#tuft" transform="translate(812 413) scale(1)"/><ellipse cx="201" cy="533" rx="38" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(328 393) scale(0.8)"/><use xlink:href="#flowers" transform="translate(478 338) scale(1)"/><ellipse cx="742" cy="491" rx="54" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(471 243) scale(0.8)"/><use xlink:href="#tuft" transform="translate(227 520) scale(1)"/><ellipse cx="1199" cy="444" rx="47" ry="4" fill="#2a536b"/><use xlink:href="#flowers" transform="translate(158 462) scale(0.8)"/><use xlink:href="#tuft" transform="translate(293 440) scale(1)"/><ellipse cx="867" cy="255" rx="16" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(1156 460) scale(0.8)"/><use xlink:href="#tuft" transform="translate(416 402) scale(1)"/><ellipse cx="633" cy="332" rx="31" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(965 282) scale(0.8)"/><use xlink:href="#tuft" transform="translate(973 283) scale(1)"/><ellipse cx="164" cy="369" rx="16" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(62 402) scale(0.8)"/><use xlink:href="#flowers" transform="translate(1132 511) scale(1)"/><ellipse cx="653" cy="399" rx="31" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(141 412) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1051 287) scale(1)"/><ellipse cx="1169" cy="537" rx="25" ry="4" fill="#2a536b"/><use xlink:href="#flowers" transform="translate(662 300) scale(0.8)"/><use xlink:href="#tuft" transform="translate(259 294) scale(1)"/><ellipse cx="1158" cy="384" rx="16" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(164 472) scale(0.8)"/><use xlink:href="#tuft" transform="translate(353 261) scale(1)"/><ellipse cx="469" cy="436" rx="34" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(684 466) scale(0.8)"/><use xlink:href="#tuft" transform="translate(499 434) scale(1)"/><ellipse cx="586" cy="369" rx="19" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(496 225) scale(0.8)"/><use xlink:href="#flowers" transform="translate(158 410) scale(1)"/><ellipse cx="1130" cy="285" rx="33" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(193 440) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1033 328) scale(1)"/><ellipse cx="257" cy="496" rx="46" ry="4" fill="#2a536b"/><use xlink:href="#flowers" transform="translate(818 360) scale(0.8)"/><use xlink:href="#tuft" transform="translate(667 462) scale(1)"/><ellipse cx="195" cy="234" rx="38" ry="4" fill="#2a536b"/><use xlink:href="#tuft" transform="translate(717 555) scale(0.8)"/><use xlink:href="#tuft" transform="translate(65 486) scale(1)"/><ellipse cx="1196" cy="482" rx="38" ry="4" fill="#2a536b"/><g clip-path="url(#meadow)"><defs><clipPath id="meadow"><rect y="188" width="1200" height="372"/></clipPath></defs><g transform="translate(600 0) scale(1)"><path d="M-71 125C-74 180 62 194 22 244S-111 305-49 372S101 445-18 565L-64 611" fill="none" stroke="#77a8c2" stroke-width="92"/>
+    <path d="M-71 125C-74 180 62 194 22 244S-111 305-49 372S101 445-18 565L-64 611" fill="none" stroke="#245281" stroke-width="76"/>
+    <path d="M-71 125C-74 180 62 194 22 244S-111 305-49 372S101 445-18 565L-64 611" fill="none" stroke="#377fb0" stroke-width="65"/>
+    <use xlink:href="#ripple" transform="translate(18 211) scale(0.6)"/><use xlink:href="#ripple" transform="translate(7 251) scale(0.7)"/><use xlink:href="#ripple" transform="translate(-61 317) scale(0.7)"/>
+    <use xlink:href="#ripple" transform="translate(-46 370) scale(0.9)"/><use xlink:href="#ripple" transform="translate(37 459) scale(0.7)"/><use xlink:href="#ripple" transform="translate(15 523) scale(0.95)"/></g></g><use xlink:href="#oak" transform="translate(0 193) scale(0.32)"/><use xlink:href="#pine" transform="translate(23 195) scale(0.45)"/><use xlink:href="#pine" transform="translate(46 198) scale(0.27)"/><use xlink:href="#pine" transform="translate(69 194) scale(0.51)"/><use xlink:href="#pine" transform="translate(92 199) scale(0.32)"/><use xlink:href="#oak" transform="translate(115 191) scale(0.45)"/><use xlink:href="#pine" transform="translate(138 199) scale(0.27)"/><use xlink:href="#pine" transform="translate(161 194) scale(0.51)"/><use xlink:href="#pine" transform="translate(184 200) scale(0.32)"/><use xlink:href="#pine" transform="translate(207 192) scale(0.45)"/><use xlink:href="#oak" transform="translate(230 197) scale(0.27)"/><use xlink:href="#pine" transform="translate(253 192) scale(0.51)"/><use xlink:href="#pine" transform="translate(276 199) scale(0.32)"/><use xlink:href="#pine" transform="translate(299 201) scale(0.45)"/><use xlink:href="#pine" transform="translate(322 198) scale(0.27)"/><use xlink:href="#oak" transform="translate(345 196) scale(0.51)"/><use xlink:href="#pine" transform="translate(368 194) scale(0.32)"/><use xlink:href="#pine" transform="translate(391 192) scale(0.45)"/><use xlink:href="#pine" transform="translate(414 194) scale(0.27)"/><use xlink:href="#pine" transform="translate(437 195) scale(0.51)"/><use xlink:href="#oak" transform="translate(460 201) scale(0.32)"/><use xlink:href="#pine" transform="translate(483 198) scale(0.45)"/><use xlink:href="#pine" transform="translate(506 194) scale(0.27)"/><use xlink:href="#pine" transform="translate(529 191) scale(0.51)"/><use xlink:href="#pine" transform="translate(667 196) scale(0.45)"/><use xlink:href="#oak" transform="translate(690 196) scale(0.27)"/><use xlink:href="#pine" transform="translate(713 201) scale(0.51)"/><use xlink:href="#pine" transform="translate(736 200) scale(0.32)"/><use xlink:href="#pine" transform="translate(759 192) scale(0.45)"/><use xlink:href="#pine" transform="translate(782 191) scale(0.27)"/><use xlink:href="#oak" transform="translate(805 200) scale(0.51)"/><use xlink:href="#pine" transform="translate(828 193) scale(0.32)"/><use xlink:href="#pine" transform="translate(851 197) scale(0.45)"/><use xlink:href="#pine" transform="translate(874 194) scale(0.27)"/><use xlink:href="#pine" transform="translate(897 197) scale(0.51)"/><use xlink:href="#oak" transform="translate(920 199) scale(0.32)"/><use xlink:href="#pine" transform="translate(943 198) scale(0.45)"/><use xlink:href="#pine" transform="translate(966 195) scale(0.27)"/><use xlink:href="#pine" transform="translate(989 192) scale(0.51)"/><use xlink:href="#pine" transform="translate(1012 197) scale(0.32)"/><use xlink:href="#oak" transform="translate(1035 202) scale(0.45)"/><use xlink:href="#pine" transform="translate(1058 201) scale(0.27)"/><use xlink:href="#pine" transform="translate(1081 200) scale(0.51)"/><use xlink:href="#pine" transform="translate(1104 199) scale(0.32)"/><use xlink:href="#pine" transform="translate(1127 195) scale(0.45)"/><use xlink:href="#oak" transform="translate(1150 199) scale(0.27)"/><use xlink:href="#pine" transform="translate(1173 198) scale(0.51)"/><use xlink:href="#pine" transform="translate(1 241) scale(0.94)"/><use xlink:href="#pine" transform="translate(154 249) scale(0.58)"/><use xlink:href="#pine" transform="translate(18 254) scale(0.66)"/><use xlink:href="#pine" transform="translate(269 257) scale(0.62)"/><use xlink:href="#oak" transform="translate(243 263) scale(0.94)"/><use xlink:href="#pine" transform="translate(292 264) scale(0.59)"/><use xlink:href="#pine" transform="translate(1 266) scale(1.11)"/><use xlink:href="#pine" transform="translate(1189 271) scale(0.6)"/><use xlink:href="#oak" transform="translate(321 275) scale(1.07)"/><use xlink:href="#oak" transform="translate(27 293) scale(0.61)"/><use xlink:href="#oak" transform="translate(1198 323) scale(0.7)"/><use xlink:href="#pine" transform="translate(1185 329) scale(0.84)"/><use xlink:href="#pine" transform="translate(1168 372) scale(0.53)"/><use xlink:href="#pine" transform="translate(35 405) scale(0.56)"/><use xlink:href="#oak" transform="translate(881 418) scale(0.74)"/><use xlink:href="#pine" transform="translate(336 434) scale(0.7)"/><use xlink:href="#pine" transform="translate(438 498) scale(0.67)"/><use xlink:href="#pine" transform="translate(1097 501) scale(0.8)"/><use xlink:href="#pine" transform="translate(490 513) scale(0.55)"/><use xlink:href="#pine" transform="translate(942 520) scale(1.01)"/><use xlink:href="#pine" transform="translate(1152 525) scale(0.85)"/><use xlink:href="#pine" transform="translate(2 529) scale(0.79)"/><use xlink:href="#pine" transform="translate(883 531) scale(0.71)"/><use xlink:href="#pine" transform="translate(864 535) scale(0.61)"/><use xlink:href="#oak" transform="translate(8 556) scale(1.45)"/><use xlink:href="#pine" transform="translate(43 556) scale(1)"/><use xlink:href="#pine" transform="translate(90 556) scale(0.72)"/><use xlink:href="#oak" transform="translate(150 556) scale(0.68)"/><use xlink:href="#pine" transform="translate(1070 556) scale(0.9)"/><use xlink:href="#pine" transform="translate(1108 556) scale(1.36)"/><use xlink:href="#oak" transform="translate(1135 556) scale(1)"/><use xlink:href="#pine" transform="translate(1183 556) scale(1.65)"/><use xlink:href="#pine" transform="translate(22 585) scale(1.45)"/><use xlink:href="#oak" transform="translate(57 585) scale(1)"/><use xlink:href="#pine" transform="translate(104 585) scale(0.72)"/><use xlink:href="#pine" transform="translate(164 585) scale(0.68)"/><use xlink:href="#oak" transform="translate(1084 585) scale(0.9)"/><use xlink:href="#pine" transform="translate(1122 585) scale(1.36)"/><use xlink:href="#pine" transform="translate(1149 585) scale(1)"/><use xlink:href="#oak" transform="translate(1197 585) scale(1.65)"/><defs>
+    <g id="engine" stroke="#192f3b" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M-24-11H25V-4H-24Z" fill="#425260"/>
+      <circle cx="-14" cy="-4" r="5" fill="#f8ebc5"/><circle cx="14" cy="-4" r="5" fill="#f8ebc5"/>
+      <path d="M-24-7V-31H9Q20-31 25-14V-7Z" fill="#ff5232"/>
+      <path d="M-24-12H25V-9H-24Z" fill="#ffeab1" stroke="none"/>
+      <path d="M-25-31H8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M7-27h6l6 10H7Z" fill="#c4eff6"/>
+      <rect x="-17" y="-26" width="16" height="10" rx="1.5" fill="#ffd44f"/>
+      <circle cx="24" cy="-12" r="3.5" fill="#fff9b5"/>
+    </g>
+    <g id="coach" stroke="#192f3b" stroke-width="2.5">
+      <circle cx="-14" cy="-4" r="5" fill="#f8ebc5"/><circle cx="14" cy="-4" r="5" fill="#f8ebc5"/>
+      <rect x="-23" y="-31" width="46" height="24" rx="4" fill="#fff2cb"/>
+      <path d="M-22-12H22" stroke="#f65537" stroke-width="5"/>
+      <path d="M-21-31H21" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-17-25H-3V-17H-17ZM3-25H17V-17H3Z" fill="#84d4f2"/>
+    </g>
+  </defs><g transform="translate(142 410) scale(1)"><title>Browser</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#1c3e56"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-47-46H47V-7H-47Z" fill="#fff2d2"/><rect x="-39" y="-34" width="19" height="16" rx="2" fill="#ffdf7a"/>
+    <rect x="20" y="-34" width="19" height="16" rx="2" fill="#ffdf7a"/>
+    <path d="M-29-33V-18M29-33V-18M-38-26H-21M21-26H38" stroke-width="2"/>
+    <path d="M-11-7V-25A11 11 0 0 1 11-25V-7Z" fill="#192f3b"/>
+    <path d="M-5-24h10v14H-5z" fill="#f36143" stroke="none"/><rect x="-47" y="-84" width="94" height="47" rx="6" fill="#f36143"/>
+        <rect x="-38" y="-76" width="76" height="31" rx="2" fill="#192f3b"/>
+        <path d="M-20-69l10 9-10 9M-2-52H16" stroke="#f7ffc6" stroke-width="4" fill="none"/>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-71" y="-147" width="142" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-66" y="-143" width="6" height="30" rx="3" fill="#f36143"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" textLength="103" lengthAdjust="spacingAndGlyphs" text-anchor="middle">Browser</text></g><g transform="translate(446 271) scale(1)"><title>API</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#1c3e56"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-14-44L0-97 14-44M-10-60 5-76M10-60-5-76" fill="none"/>
+        <circle cy="-87" r="6" fill="#ff7750"/>
+        <path d="M-14-95q-6 8 0 16M14-95q6 8 0 16M-21-101q-11 14 0 28M21-101q11 14 0 28" fill="none"/>
+        <path d="M-47-46H47V-7H-47Z" fill="#fff2d2"/><rect x="-39" y="-34" width="19" height="16" rx="2" fill="#ffdf7a"/>
+    <rect x="20" y="-34" width="19" height="16" rx="2" fill="#ffdf7a"/>
+    <path d="M-29-33V-18M29-33V-18M-38-26H-21M21-26H38" stroke-width="2"/>
+    <path d="M-11-7V-25A11 11 0 0 1 11-25V-7Z" fill="#192f3b"/>
+    <path d="M-5-24h10v14H-5z" fill="#00a58d" stroke="none"/><path d="M-50-55H50L56-41H-56Z" fill="#00a58d"/>
+    <path d="M-52-39H52" stroke-width="3.5"/><circle cy="-48" r="10" fill="#fff9e5"/><path d="M0 -54v6l4 2" fill="none" stroke-width="2.3"/>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-48" y="-147" width="96" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-43" y="-143" width="6" height="30" rx="3" fill="#00a58d"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" text-anchor="middle">API</text></g><g transform="translate(754 475) scale(1)"><title>Cache</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#1c3e56"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-47-46H47V-7H-47Z" fill="#fff2d2"/><rect x="-39" y="-34" width="19" height="16" rx="2" fill="#ffdf7a"/>
+    <rect x="20" y="-34" width="19" height="16" rx="2" fill="#ffdf7a"/>
+    <path d="M-29-33V-18M29-33V-18M-38-26H-21M21-26H38" stroke-width="2"/>
+    <path d="M-11-7V-25A11 11 0 0 1 11-25V-7Z" fill="#192f3b"/>
+    <path d="M-5-24h10v14H-5z" fill="#8564d4" stroke="none"/><rect x="-42" y="-75" width="84" height="34" rx="5" fill="#8564d4"/>
+        <path d="M-31-63H31M-31-52H31" stroke-width="5"/>
+        <path d="M4-91-19-54H-4L-9-29 19-66H4L13-91Z" fill="#ffd340"/>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-56" y="-147" width="112" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-51" y="-143" width="6" height="30" rx="3" fill="#8564d4"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" text-anchor="middle">Cache</text></g><g transform="translate(1058 320) scale(1)"><title>DB</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#1c3e56"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="translate(0 0) scale(1)"><path d="M-40-23V-14C-40-1 40-1 40-14V-23" fill="#ffac30"/>
+        <path d="M-40-31V-18C-40-4 40-4 40-18V-31" fill="#f3faff"/>
+        <ellipse cy="-31" rx="40" ry="10" fill="#ffac30"/>
+        <path d="M-30-18l5 1M-17-16l3 .5" stroke-width="3"/></g><g transform="translate(0 -20) scale(1)"><path d="M-40-23V-14C-40-1 40-1 40-14V-23" fill="#ffac30"/>
+        <path d="M-40-31V-18C-40-4 40-4 40-18V-31" fill="#f3faff"/>
+        <ellipse cy="-31" rx="40" ry="10" fill="#ffac30"/>
+        <path d="M-30-18l5 1M-17-16l3 .5" stroke-width="3"/></g><g transform="translate(0 -40) scale(1)"><path d="M-40-23V-14C-40-1 40-1 40-14V-23" fill="#ffac30"/>
+        <path d="M-40-31V-18C-40-4 40-4 40-18V-31" fill="#f3faff"/>
+        <ellipse cy="-31" rx="40" ry="10" fill="#ffac30"/>
+        <path d="M-30-18l5 1M-17-16l3 .5" stroke-width="3"/></g>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-48" y="-147" width="96" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-43" y="-143" width="6" height="30" rx="3" fill="#ffac30"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" text-anchor="middle">DB</text></g><defs><path id="rail" d="M142 410C258 410 330 271 446 271M446 271C563 271 637 475 754 475M446 271C563 271 637 296 754 296C870 296 942 320 1058 320M65 410h154M369 271h154M677 475h154M981 320h154"/></defs>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#rail" stroke="#192f3b" stroke-width="26" opacity=".29" transform="translate(0 5)"/>
+    <use xlink:href="#rail" stroke="#192f3b" stroke-width="24" /><use xlink:href="#rail" stroke="#a07e65" stroke-width="19" />
+    <use xlink:href="#rail" stroke="#564638" stroke-width="20" stroke-linecap="butt" stroke-dasharray="5 6"/>
+    <use xlink:href="#rail" stroke="#192f3b" stroke-width="12" /><use xlink:href="#rail" stroke="#efe5ce" stroke-width="9" /><use xlink:href="#rail" stroke="#192f3b" stroke-width="5" />
+    </g><style>@media (prefers-reduced-motion:reduce){.ct-play{display:none!important}.ct-print{display:inline!important}}</style>
+    <g class="ct-print"><set attributeName="display" to="none" begin="0s" dur="indefinite"/><path d="M142 410C258 410 330 271 446 271" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g transform="translate(280 351) rotate(-36)"><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g></g><g transform="translate(315 325) rotate(-36)"><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">01 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >Browser  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >GET /cats/17</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="0" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="32" y="87" width="162.28571" height="5" rx="2" fill="#ffce4e"></rect></g></g>
+    <g class="ct-play"><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.14286" values="inline;none"/><path d="M142 410C258 410 330 271 446 271" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M91 410H142C258 410 330 271 446 271"
+      rotate="auto" calcMode="linear" keyTimes="0;0.01;0.12714;1" keyPoints="0;0;0.86973;0.86973"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M91 410H142C258 410 330 271 446 271"
+      rotate="auto" calcMode="linear" keyTimes="0;0.01;0.12714;1" keyPoints="0.13027;0.13027;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">01 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >Browser  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >GET /cats/17</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="0" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="32" y="87" width="162.28571" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;162.28571;162.28571"
+    keyTimes="0;0.14286;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.14286;0.28571" values="none;inline;none"/><path d="M446 271C563 271 637 475 754 475" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.15286;0.27;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.15286;0.27;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">02 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  Cache</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Look up cat 17</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="162.28571" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="194.28571" y="87" width="162.28571" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;162.28571;162.28571"
+    keyTimes="0;0.14286;0.28571;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.28571;0.42857" values="none;inline;none"/><path d="M754 475C637 475 563 271 446 271" stroke="#7ce6c9" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(-1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M805 475H754C637 475 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.29571;0.41286;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(-1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M805 475H754C637 475 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.29571;0.41286;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#7ce6c9"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">03 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >Cache  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#7ce6c9" >Cache miss</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="324.57143" height="5" rx="2" fill="#7ce6c9"/>
+    <rect x="356.57143" y="87" width="162.28571" height="5" rx="2" fill="#7ce6c9"><animate attributeName="width" values="0;0;162.28571;162.28571"
+    keyTimes="0;0.28571;0.42857;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.42857;0.57143" values="none;inline;none"/><path d="M446 271C563 271 637 296 754 296C870 296 942 320 1058 320" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(1058 320) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M395 271H446C563 271 637 296 754 296C870 296 942 320 1058 320"
+      rotate="auto" calcMode="linear" keyTimes="0;0.43857;0.55571;1" keyPoints="0;0;0.92336;0.92336"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M395 271H446C563 271 637 296 754 296C870 296 942 320 1058 320"
+      rotate="auto" calcMode="linear" keyTimes="0;0.43857;0.55571;1" keyPoints="0.07664;0.07664;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">04 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  DB</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Read the record</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="486.85714" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="518.85714" y="87" width="162.28571" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;162.28571;162.28571"
+    keyTimes="0;0.42857;0.57143;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.57143;0.71429" values="none;inline;none"/><path d="M1058 320C942 320 870 296 754 296C637 296 563 271 446 271" stroke="#7ce6c9" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(1058 320) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(-1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M1109 320H1058C942 320 870 296 754 296C637 296 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.58143;0.69857;1" keyPoints="0;0;0.92336;0.92336"/></g><g><g transform="scale(-1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M1109 320H1058C942 320 870 296 754 296C637 296 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.58143;0.69857;1" keyPoints="0.07664;0.07664;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#7ce6c9"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">05 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >DB  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#7ce6c9" >Mochi</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="649.14286" height="5" rx="2" fill="#7ce6c9"/>
+    <rect x="681.14286" y="87" width="162.28571" height="5" rx="2" fill="#7ce6c9"><animate attributeName="width" values="0;0;162.28571;162.28571"
+    keyTimes="0;0.57143;0.71429;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.71429;0.85714" values="none;inline;none"/><path d="M446 271C563 271 637 475 754 475" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.72429;0.84143;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.72429;0.84143;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">06 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  Cache</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Store for 60 seconds</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="811.42857" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="843.42857" y="87" width="162.28571" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;162.28571;162.28571"
+    keyTimes="0;0.71429;0.85714;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="18.2s"
+    repeatCount="indefinite" keyTimes="0;0.85714" values="none;inline"/><path d="M446 271C330 271 258 410 142 410" stroke="#7ce6c9" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(-1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M497 271H446C330 271 258 410 142 410"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.86714;0.98429;1" keyPoints="0;0;0.86973;0.86973"/></g><g><g transform="scale(-1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="18.2s" repeatCount="indefinite" path="M497 271H446C330 271 258 410 142 410"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.86714;0.98429;1" keyPoints="0.13027;0.13027;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#7ce6c9"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">07 / 07</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  Browser</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#7ce6c9" >200 OK · Mochi</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="973.71429" height="5" rx="2" fill="#7ce6c9"/>
+    <rect x="1005.71429" y="87" width="162.28571" height="5" rx="2" fill="#7ce6c9"><animate attributeName="width" values="0;0;162.28571"
+    keyTimes="0;0.85714;1" dur="18.2s" repeatCount="indefinite"/></rect></g></g></g>
+  </svg>

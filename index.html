@@ -3,26 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta property="og:title" content="ChooTrace · Your stack, by rail">
+  <meta property="og:description" content="Turn a Mermaid sequence into a tiny working railway. Follow each request and save one animated SVG.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mingtat.github.io/chootrace/examples/social.png">
+  <meta property="og:image:alt" content="An AI assistant, a model, an editor, tests and a user are linked by a miniature railway.">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fffdf5">
   <meta name="description" content="Turn Mermaid sequences into animated miniature railways. Follow a request one hop at a time and export a script-free SVG for GitHub. No sign-in or uploads.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <title>ChooTrace — Mermaid to animated railway diagrams</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./style.css?v=1.0">
+  <script type="module" src="./app.js?v=1.0"></script>
 </head>
 <body>
   <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
     <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5.1 5 1.3 7L12 18l-6.2 3.5 1.3-7L2 9.5l7-1Z"/></symbol>
-    <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
-    <symbol id="link" viewBox="0 0 24 24"><path d="M9 15l6-6m-4-2 3-3a5 5 0 0 1 7 7l-3 3m-5 3-3 3a5 5 0 0 1-7-7l3-3"/></symbol>
-    <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></symbol>
-    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
-    <symbol id="prev" viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></symbol>
-    <symbol id="next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></symbol>
-    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
-    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z" fill="currentColor"/></symbol>
-    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="icon-get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="icon-link" viewBox="0 0 24 24"><path d="M9 15l6-6m-4-2 3-3a5 5 0 0 1 7 7l-3 3m-5 3-3 3a5 5 0 0 1-7-7l3-3"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+    <symbol id="icon-prev" viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z" fill="currentColor"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
   </svg>
   <header class="row">
     <a class="brand row" href="./"><img src="./favicon.svg" width="39" height="39" alt="">ChooTrace</a>
@@ -39,9 +47,9 @@
         <p data-t="sub">Paste a Mermaid diagram. Follow the request. Export an animated SVG.</p>
       </div>
       <div class="row actions">
-        <button id="share" data-export class="btn"><svg><use href="#link"/></svg><span data-t="share">Share route</span></button>
+        <button id="share" data-export class="btn"><svg><use href="#icon-link"/></svg><span data-t="share">Share route</span></button>
         <div class="row split">
-          <button class="btn gold" id="save" data-export><svg><use href="#get"/></svg><span data-t="save">Download SVG</span></button>
+          <button class="btn gold" id="save" data-export><svg><use href="#icon-get"/></svg><span data-t="save">Download SVG</span></button>
           <button class="btn gold" id="more" data-label="more" aria-label="More exports" popovertarget="exports" data-export><svg><path d="m6 9 6 6 6-6"/></svg></button>
         </div>
         <div id="exports" popover>
@@ -70,22 +78,22 @@
       <section id="preview" class="panel">
         <div id="mount"><noscript>Enable JavaScript or use the command line to render your diagram.</noscript></div>
         <div class="row transport">
-          <button id="prev" data-label="prev" aria-label="Previous step"><svg><use href="#prev"/></svg></button>
-          <button id="toggle" aria-label="Pause"><svg><use href="#pause"/></svg></button>
-          <button id="next" data-label="next" aria-label="Next step"><svg><use href="#next"/></svg></button>
+          <button id="prev" data-label="prev" aria-label="Previous step"><svg><use href="#icon-prev"/></svg></button>
+          <button id="toggle" aria-label="Pause"><svg><use href="#icon-pause"/></svg></button>
+          <button id="next" data-label="next" aria-label="Next step"><svg><use href="#icon-next"/></svg></button>
           <input id="seek" type="range" min="0" max="1000" value="0" data-label="seek" aria-label="Time">
           <output id="time"></output>
           <select id="speed" data-label="speed" aria-label="Playback speed">
             <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
           </select>
-          <button id="focus" aria-pressed="false" data-label="focus" aria-label="Presentation view"><svg><use href="#expand"/></svg></button>
+          <button id="focus" aria-pressed="false" data-label="focus" aria-label="Presentation view"><svg><use href="#icon-expand"/></svg></button>
         </div>
       </section>
       <section class="panel editor">
         <div class="row filebar">
-          <svg><use href="#code"/></svg><label for="source">Mermaid</label>
+          <svg><use href="#icon-code"/></svg><label for="source">Mermaid</label>
           <button id="import" class="plain" data-t="open">Open file</button><input type="file" id="file" accept=".mmd,.mermaid,.txt,.md" hidden>
-          <button id="copy" data-label="copy" aria-label="Copy source"><svg><use href="#copy"/></svg></button>
+          <button id="copy" data-label="copy" aria-label="Copy source"><svg><use href="#icon-copy"/></svg></button>
         </div>
         <div class="sheet">
           <div id="linebar" aria-hidden="true"></div>

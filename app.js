@@ -68,7 +68,7 @@ function toggleLabel() {
   const label = playing ? lang('Pause','暂停') : lang('Play','播放');
   $('toggle').setAttribute('aria-label',label);
   $('toggle').title = label;
-  $('toggle').querySelector('use').setAttribute('href',playing?'#pause':'#play');
+  $('toggle').querySelector('use').setAttribute('href',playing?'#icon-pause':'#icon-play');
 }
 function sync() {
   if (!svg || !valid) return;
@@ -147,7 +147,7 @@ function position() {
   return valid && duration ? (svg.getCurrentTime()%duration)/duration : 0;
 }
 function load(data, remember=true) {
-  if (remember && source.value!==data.source) {
+  if (remember && source.value!==data.source && (!chosen() || !previous)) {
     previous={source:source.value,theme};
     $('undo').hidden=false;
   }
@@ -155,14 +155,15 @@ function load(data, remember=true) {
   source.scrollTop=0;
   source.scrollLeft=0;
   theme=data.theme;
-  build(playing?0:.48/Math.max(1,source.value.split('\n').length-2));
+  build(0);
+  if (!playing && valid) jump(0);
 }
 function clearHash() {
   if (location.hash) history.replaceState(null,'',location.pathname+location.search);
 }
 function openLink() {
   try {
-    if (location.hash.length>100000) throw new Error();
+    if (location.hash.length>165000) throw new Error();
     const params=new URLSearchParams(location.hash.slice(1));
     const name=params.get('example') || 'agent';
     const base=Object.hasOwn(examples,name)?examples[name]:examples.agent;
@@ -230,8 +231,9 @@ $('toggle').onclick=()=>setPlaying(!playing);
 $('prev').onclick=()=>jump(-1);
 $('next').onclick=()=>jump(1);
 seek.oninput=()=>{
+  const target = Math.min(.99999,Number(seek.value)/1000);
   setPlaying(false);
-  svg.setCurrentTime(duration*Math.min(.99999,Number(seek.value)/1000));
+  svg.setCurrentTime(duration*target);
   sync();
 };
 $('speed').onchange=()=>{

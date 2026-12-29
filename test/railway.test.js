@@ -110,3 +110,15 @@ for (const [name,{source,theme}] of Object.entries(examples)) {
     }
   });
 }
+
+test('page controls, icons and embedded SVG have unique IDs', () => {
+  const html = readFileSync(new URL('../index.html',import.meta.url),'utf8');
+  const page = html + render(examples.agent.source);
+  const ids = Array.from(page.matchAll(/\bid="([^"]+)"/g), m => m[1]);
+  assert.equal(ids.length,new Set(ids).size);
+  for (const [,id] of page.matchAll(/<use (?:xlink:)?href="#([^"]+)"/g))
+    assert.ok(ids.includes(id),'missing icon or drawing: '+id);
+  const script = readFileSync(new URL('../app.js',import.meta.url),'utf8');
+  for (const [,id] of script.matchAll(/\$\('([^']+)'\)/g))
+    assert.ok(ids.includes(id),'missing control: '+id);
+});

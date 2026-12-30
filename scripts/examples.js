@@ -1,13 +1,15 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { render } from '../src/index.js';
 
-const routes = {agent:'alpine', cache:'midnight', deploy:'sakura', rag:'alpine', delivery:'sakura'};
+const routes = {
+  retry: 'sakura', 'retry-zh': 'sakura', approval: 'alpine', 'approval-zh': 'alpine',
+  agent:'alpine', cache:'midnight', deploy:'sakura', rag:'alpine', delivery:'sakura'};
 const examples = {};
 for (const [name, theme] of Object.entries(routes)) {
   const source = readFileSync(new URL('../examples/' + name + '.mmd', import.meta.url),'utf8');
   examples[name] = { theme, source };
-  if (['agent','cache','deploy'].includes(name)) {
-    writeFileSync(new URL('../examples/' + name + '.svg',import.meta.url), render(source, { theme }));
+  if (['agent','cache','deploy','retry'].includes(name)) {
+    writeFileSync(new URL('../examples/' + name + '.svg',import.meta.url), render(source, { theme, seconds: name === 'retry' ? 1.4 : 2.6 }));
   }
 }
 writeFileSync(new URL('../examples.js',import.meta.url),

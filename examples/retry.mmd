@@ -1,0 +1,19 @@
+sequenceDiagram
+  %% expect API->>Kitchen <= 1
+  App->>API: One ramen · key A
+  API->>DB: Save A
+  DB-->>API: Order 41
+  API->>Kitchen: Cook 41
+  App->>App: Timed out
+  loop Retries
+    App->>API: Retry with key A
+    alt Create another order
+      API->>DB: Insert again
+      DB-->>API: New order
+      API->>Kitchen: Cook again
+    else Reuse the key
+      API->>DB: Get or create A
+      DB-->>API: Already saved · 41
+    end
+  end
+  API-->>App: Order confirmed

@@ -1,0 +1,17 @@
+sequenceDiagram
+  User->>Agent: Draft a reply
+  Agent->>Model: Write a draft
+  Model-->>Agent: Draft ready
+  Agent-->>User: Review draft
+  alt Approved
+    %% expect Agent->>Mail == 1
+    User->>Agent: Looks good
+    Agent->>Mail: Send reply
+    Mail-->>Agent: Sent
+  else Changes requested
+    %% expect Agent->>Mail == 0
+    User->>Agent: Revise first
+    Agent->>Model: Revise draft
+    Model-->>Agent: New draft
+    Agent-->>User: Review again
+  end

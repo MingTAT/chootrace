@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="665" viewBox="0 0 1200 665" role="img" font-family="system-ui, sans-serif" font-weight="700">
+    <title>App · API · DB · Kitchen</title>
+    <desc>1. App → API  One ramen · key A
+2. API → DB  Save A
+3. DB → API  Order 41
+4. API → Kitchen  Cook 41
+5. App → App  Timed out
+6. App → API  Retry with key A
+7. API → DB  Insert again
+8. DB → API  New order
+9. API → Kitchen  Cook again
+10. API → App  Order confirmed</desc>
+    <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ffb5b0"/><stop offset="1" stop-color="#fff1d3"/>
+    </linearGradient>
+    <g id="cloud" fill="#ffe8d9">
+      <path d="M0 0Q-4-9 17-10Q25-26 42-20C60-51 94-41 101-17Q119-23 129-9Q153-9 148 0Z"/>
+      <path d="M96 6h68q8 0 0 4H96q-8 0 0-4M-21-6H-6v4h-15z"/>
+    </g>
+    <g id="peak">
+      <path fill="#ba829d" d="M-175 0-86-68-71-64-10-135Q0-145 10-135L66-74 81-79 183 0Z"/>
+      <path fill="#956e91" d="M0-140 66-74 81-79 183 0 85 0 26-65 46-24-7-97Z"/>
+      <path fill="#ffeada" d="M-52-86-9-135Q0-145 10-135L54-87 24-101 17-90-3-113-18-90-23-102Z"/>
+    </g>
+    <g id="pine" stroke="#192f3b" stroke-linejoin="round" stroke-width="2.1">
+      <ellipse cy="1" rx="20" ry="5" fill="#ca9383" stroke="none"/>
+      <path d="M-3-22H3V0H-3Z" fill="#a27150"/>
+      <path d="M0-59-14-34H-9L-19-17H-13L-22-7H22L13-17H19L9-34H14Z" fill="#965775"/>
+      <path d="M0-56-12-35H-6L-16-18H-10L-18-9H0L-5-21H1L-4-36H1Z" stroke="none" fill="#e57f99"/>
+    </g>
+    <g id="oak">
+      <ellipse rx="24" ry="6" fill="#ca9383"/>
+      <path d="M-3-27H3V0H-3Z" stroke="#192f3b" stroke-width="2" fill="#ad7450"/>
+      <path d="M-4-11Q-29-11-22-31Q-26-46-11-47Q-2-65 14-50Q29-47 21-33Q31-17 13-13Z" stroke="#192f3b" stroke-width="2.3" fill="#f096ae"/>
+      <path d="M-19-30Q-24-45-10-45Q1-62 11-49Q19-45 12-39Q5-35 3-30Q-5-22-8-32Q-15-23-19-30" fill="#ffd0d8"/>
+      <path d="M0-12V-26M0-16 10-26M0-20-8-26" stroke="#192f3b" stroke-width="2" fill="none"/>
+    </g>
+    <g id="tuft" stroke="#ca9383" stroke-width="3" stroke-linecap="round">
+      <path d="M-5 0-8-4M0-2 1-8M5 0 8-3"/>
+    </g>
+    <g id="flowers"><use xlink:href="#tuft"/><circle cx="1" cy="-8" r="3.3" fill="#fff5ec"/><circle cx="-8" cy="-4" r="2.5" fill="#ff8056"/></g>
+    <path id="ripple" d="M-24 0H5M14 0H18M-8 6H32" fill="none" stroke="#ffe8d9" stroke-width="3.5" stroke-linecap="round" opacity=".77"/>
+    <path id="bird" d="M0 0q8-1 12 6q3-7 12-7" stroke="#192f3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path id="star" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z" fill="#fff"/>
+  </defs><rect width="1200" height="214" fill="url(#sky)"/>
+    <circle cx="912" cy="75" r="60" fill="#fff5cd" opacity=".18"/>
+    <circle cx="912" cy="75" r="40" fill="#fff5cd"/>
+
+    <use xlink:href="#cloud" transform="translate(60 78) scale(1.1)"/><use xlink:href="#cloud" transform="translate(456 53) scale(0.76)"/><use xlink:href="#cloud" transform="translate(972 97) scale(1.27)"/>
+    <path d="M0 165q80 -75 160 0q80 -50 160 0q80 -92 160 0q80 -38 160 0q80 -98 160 0q80 -72 160 0q80 -28 160 0q80 -95 160 0V225H0Z" fill="#d698a1"/>
+    <use xlink:href="#peak" transform="translate(22 187) scale(0.86)"/><use xlink:href="#peak" transform="translate(217 187) scale(1.09)"/><use xlink:href="#peak" transform="translate(412 187) scale(0.69)"/><use xlink:href="#peak" transform="translate(607 187) scale(0.92)"/><use xlink:href="#peak" transform="translate(802 187) scale(0.5)"/><use xlink:href="#peak" transform="translate(997 187) scale(0.81)"/><use xlink:href="#peak" transform="translate(1192 187) scale(1.18)"/><use xlink:href="#peak" transform="translate(1387 187) scale(0.86)"/>
+    <use xlink:href="#cloud" transform="translate(204 122) scale(0.6)"/><use xlink:href="#cloud" transform="translate(612 114) scale(0.94)"/>
+<use xlink:href="#bird" transform="translate(336 56) scale(1)"/><use xlink:href="#bird" transform="translate(372 40) scale(0.8)"/><use xlink:href="#bird" transform="translate(384 71) scale(0.65)"/>
+    <path d="M0 176q80 -36 160 0q80 -42 160 0q80 -64 160 0q80 -57 160 0q80 -51 160 0q80 -33 160 0q80 -37 160 0q80 -60 160 0V225H0Z" fill="#b49099"/><path d="M0 186q80 -14 160 0q80 -11 160 0q80 -18 160 0q80 -17 160 0q80 -17 160 0q80 -19 160 0q80 -17 160 0q80 -11 160 0V225H0Z" fill="#986c7f"/>
+    <rect y="188" width="1200" height="380" fill="#f2cf90"/>
+    <path d="M0 196Q216 164 480 192T1200 188V237Q888 207 444 232T0 240Z" fill="#ffe2aa"/>
+    <path d="M0 305Q192 409 552 316T1200 355V397Q936 307 624 415T0 349Z" fill="#dfb985"/>
+    <path d="M0 508Q252 440 480 499T1200 441V567H0Z" fill="#ffe2aa"/><ellipse cx="168" cy="438" rx="46" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(58 402) scale(0.8)"/><use xlink:href="#tuft" transform="translate(221 393) scale(1)"/><ellipse cx="303" cy="277" rx="36" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(261 482) scale(0.8)"/><use xlink:href="#flowers" transform="translate(1143 297) scale(1)"/><ellipse cx="207" cy="211" rx="30" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(371 366) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1145 218) scale(1)"/><ellipse cx="430" cy="547" rx="19" ry="4" fill="#dfb985"/><use xlink:href="#flowers" transform="translate(679 420) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1195 360) scale(1)"/><ellipse cx="598" cy="222" rx="42" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(348 533) scale(0.8)"/><use xlink:href="#tuft" transform="translate(987 282) scale(1)"/><ellipse cx="843" cy="223" rx="52" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(902 515) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1092 321) scale(1)"/><ellipse cx="262" cy="243" rx="32" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(645 458) scale(0.8)"/><use xlink:href="#flowers" transform="translate(599 496) scale(1)"/><ellipse cx="903" cy="257" rx="41" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(638 346) scale(0.8)"/><use xlink:href="#tuft" transform="translate(78 351) scale(1)"/><ellipse cx="960" cy="525" rx="18" ry="4" fill="#dfb985"/><use xlink:href="#flowers" transform="translate(0 337) scale(0.8)"/><use xlink:href="#tuft" transform="translate(576 438) scale(1)"/><ellipse cx="659" cy="424" rx="41" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(975 455) scale(0.8)"/><use xlink:href="#tuft" transform="translate(559 462) scale(1)"/><ellipse cx="998" cy="441" rx="45" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(542 302) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1181 540) scale(1)"/><ellipse cx="437" cy="513" rx="54" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(399 511) scale(0.8)"/><use xlink:href="#flowers" transform="translate(953 395) scale(1)"/><ellipse cx="1165" cy="531" rx="24" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(1018 309) scale(0.8)"/><use xlink:href="#tuft" transform="translate(927 529) scale(1)"/><ellipse cx="1086" cy="208" rx="22" ry="4" fill="#dfb985"/><use xlink:href="#flowers" transform="translate(363 270) scale(0.8)"/><use xlink:href="#tuft" transform="translate(626 344) scale(1)"/><ellipse cx="320" cy="546" rx="27" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(1171 354) scale(0.8)"/><use xlink:href="#tuft" transform="translate(867 222) scale(1)"/><ellipse cx="262" cy="472" rx="51" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(704 355) scale(0.8)"/><use xlink:href="#tuft" transform="translate(15 523) scale(1)"/><ellipse cx="437" cy="430" rx="36" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(322 262) scale(0.8)"/><use xlink:href="#flowers" transform="translate(740 482) scale(1)"/><ellipse cx="1163" cy="470" rx="33" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(476 440) scale(0.8)"/><use xlink:href="#tuft" transform="translate(22 398) scale(1)"/><ellipse cx="936" cy="332" rx="43" ry="4" fill="#dfb985"/><use xlink:href="#flowers" transform="translate(319 443) scale(0.8)"/><use xlink:href="#tuft" transform="translate(541 301) scale(1)"/><ellipse cx="204" cy="492" rx="33" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(454 341) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1116 515) scale(1)"/><ellipse cx="1174" cy="247" rx="40" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(791 252) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1193 542) scale(1)"/><ellipse cx="727" cy="531" rx="27" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(602 425) scale(0.8)"/><use xlink:href="#flowers" transform="translate(168 470) scale(1)"/><ellipse cx="621" cy="342" rx="36" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(564 356) scale(0.8)"/><use xlink:href="#tuft" transform="translate(90 213) scale(1)"/><ellipse cx="502" cy="394" rx="21" ry="4" fill="#dfb985"/><use xlink:href="#flowers" transform="translate(974 220) scale(0.8)"/><use xlink:href="#tuft" transform="translate(1129 443) scale(1)"/><ellipse cx="711" cy="264" rx="53" ry="4" fill="#dfb985"/><use xlink:href="#tuft" transform="translate(708 301) scale(0.8)"/><use xlink:href="#tuft" transform="translate(641 345) scale(1)"/><ellipse cx="455" cy="422" rx="48" ry="4" fill="#dfb985"/><g clip-path="url(#meadow)"><defs><clipPath id="meadow"><rect y="188" width="1200" height="372"/></clipPath></defs><g transform="translate(600 0) scale(1)"><path d="M-71 125C-74 180 62 194 22 244S-111 305-49 372S101 445-18 565L-64 611" fill="none" stroke="#ffedc1" stroke-width="92"/>
+    <path d="M-71 125C-74 180 62 194 22 244S-111 305-49 372S101 445-18 565L-64 611" fill="none" stroke="#6d9caf" stroke-width="76"/>
+    <path d="M-71 125C-74 180 62 194 22 244S-111 305-49 372S101 445-18 565L-64 611" fill="none" stroke="#8cc1d0" stroke-width="65"/>
+    <use xlink:href="#ripple" transform="translate(18 211) scale(0.6)"/><use xlink:href="#ripple" transform="translate(7 251) scale(0.7)"/><use xlink:href="#ripple" transform="translate(-61 317) scale(0.7)"/>
+    <use xlink:href="#ripple" transform="translate(-46 370) scale(0.9)"/><use xlink:href="#ripple" transform="translate(37 459) scale(0.7)"/><use xlink:href="#ripple" transform="translate(15 523) scale(0.95)"/></g></g><use xlink:href="#oak" transform="translate(0 202) scale(0.32)"/><use xlink:href="#pine" transform="translate(23 195) scale(0.45)"/><use xlink:href="#pine" transform="translate(46 192) scale(0.27)"/><use xlink:href="#pine" transform="translate(69 193) scale(0.51)"/><use xlink:href="#pine" transform="translate(92 201) scale(0.32)"/><use xlink:href="#oak" transform="translate(115 202) scale(0.45)"/><use xlink:href="#pine" transform="translate(138 198) scale(0.27)"/><use xlink:href="#pine" transform="translate(161 200) scale(0.51)"/><use xlink:href="#pine" transform="translate(184 192) scale(0.32)"/><use xlink:href="#pine" transform="translate(207 199) scale(0.45)"/><use xlink:href="#oak" transform="translate(230 194) scale(0.27)"/><use xlink:href="#pine" transform="translate(253 198) scale(0.51)"/><use xlink:href="#pine" transform="translate(276 199) scale(0.32)"/><use xlink:href="#pine" transform="translate(299 193) scale(0.45)"/><use xlink:href="#pine" transform="translate(322 192) scale(0.27)"/><use xlink:href="#oak" transform="translate(345 202) scale(0.51)"/><use xlink:href="#pine" transform="translate(368 199) scale(0.32)"/><use xlink:href="#pine" transform="translate(391 195) scale(0.45)"/><use xlink:href="#pine" transform="translate(414 197) scale(0.27)"/><use xlink:href="#pine" transform="translate(437 197) scale(0.51)"/><use xlink:href="#oak" transform="translate(460 195) scale(0.32)"/><use xlink:href="#pine" transform="translate(483 196) scale(0.45)"/><use xlink:href="#pine" transform="translate(506 200) scale(0.27)"/><use xlink:href="#pine" transform="translate(529 193) scale(0.51)"/><use xlink:href="#pine" transform="translate(667 192) scale(0.45)"/><use xlink:href="#oak" transform="translate(690 197) scale(0.27)"/><use xlink:href="#pine" transform="translate(713 201) scale(0.51)"/><use xlink:href="#pine" transform="translate(736 201) scale(0.32)"/><use xlink:href="#pine" transform="translate(759 197) scale(0.45)"/><use xlink:href="#pine" transform="translate(782 197) scale(0.27)"/><use xlink:href="#oak" transform="translate(805 196) scale(0.51)"/><use xlink:href="#pine" transform="translate(828 192) scale(0.32)"/><use xlink:href="#pine" transform="translate(851 197) scale(0.45)"/><use xlink:href="#pine" transform="translate(874 201) scale(0.27)"/><use xlink:href="#pine" transform="translate(897 194) scale(0.51)"/><use xlink:href="#oak" transform="translate(920 202) scale(0.32)"/><use xlink:href="#pine" transform="translate(943 201) scale(0.45)"/><use xlink:href="#pine" transform="translate(966 194) scale(0.27)"/><use xlink:href="#pine" transform="translate(989 197) scale(0.51)"/><use xlink:href="#pine" transform="translate(1012 194) scale(0.32)"/><use xlink:href="#oak" transform="translate(1035 193) scale(0.45)"/><use xlink:href="#pine" transform="translate(1058 194) scale(0.27)"/><use xlink:href="#pine" transform="translate(1081 202) scale(0.51)"/><use xlink:href="#pine" transform="translate(1104 197) scale(0.32)"/><use xlink:href="#pine" transform="translate(1127 192) scale(0.45)"/><use xlink:href="#oak" transform="translate(1150 193) scale(0.27)"/><use xlink:href="#pine" transform="translate(1173 199) scale(0.51)"/><use xlink:href="#oak" transform="translate(831 234) scale(0.96)"/><use xlink:href="#pine" transform="translate(337 245) scale(0.96)"/><use xlink:href="#pine" transform="translate(195 260) scale(0.87)"/><use xlink:href="#pine" transform="translate(1189 271) scale(0.6)"/><use xlink:href="#oak" transform="translate(27 293) scale(0.61)"/><use xlink:href="#pine" transform="translate(1168 372) scale(0.53)"/><use xlink:href="#oak" transform="translate(881 418) scale(0.74)"/><use xlink:href="#pine" transform="translate(874 429) scale(0.71)"/><use xlink:href="#pine" transform="translate(469 438) scale(0.82)"/><use xlink:href="#pine" transform="translate(1196 478) scale(0.87)"/><use xlink:href="#pine" transform="translate(377 479) scale(0.57)"/><use xlink:href="#pine" transform="translate(1058 482) scale(0.55)"/><use xlink:href="#pine" transform="translate(257 490) scale(0.98)"/><use xlink:href="#pine" transform="translate(438 498) scale(0.67)"/><use xlink:href="#pine" transform="translate(886 506) scale(0.91)"/><use xlink:href="#pine" transform="translate(1182 508) scale(1)"/><use xlink:href="#pine" transform="translate(433 516) scale(0.89)"/><use xlink:href="#pine" transform="translate(1152 525) scale(0.85)"/><use xlink:href="#pine" transform="translate(883 531) scale(0.71)"/><use xlink:href="#oak" transform="translate(8 556) scale(1.45)"/><use xlink:href="#pine" transform="translate(43 556) scale(1)"/><use xlink:href="#pine" transform="translate(90 556) scale(0.72)"/><use xlink:href="#oak" transform="translate(150 556) scale(0.68)"/><use xlink:href="#pine" transform="translate(1070 556) scale(0.9)"/><use xlink:href="#pine" transform="translate(1108 556) scale(1.36)"/><use xlink:href="#oak" transform="translate(1135 556) scale(1)"/><use xlink:href="#pine" transform="translate(1183 556) scale(1.65)"/><use xlink:href="#pine" transform="translate(22 585) scale(1.45)"/><use xlink:href="#oak" transform="translate(57 585) scale(1)"/><use xlink:href="#pine" transform="translate(104 585) scale(0.72)"/><use xlink:href="#pine" transform="translate(164 585) scale(0.68)"/><use xlink:href="#oak" transform="translate(1084 585) scale(0.9)"/><use xlink:href="#pine" transform="translate(1122 585) scale(1.36)"/><use xlink:href="#pine" transform="translate(1149 585) scale(1)"/><use xlink:href="#oak" transform="translate(1197 585) scale(1.65)"/><defs>
+    <g id="engine" stroke="#192f3b" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M-24-11H25V-4H-24Z" fill="#425260"/>
+      <circle cx="-14" cy="-4" r="5" fill="#f8ebc5"/><circle cx="14" cy="-4" r="5" fill="#f8ebc5"/>
+      <path d="M-24-7V-31H9Q20-31 25-14V-7Z" fill="#ff5232"/>
+      <path d="M-24-12H25V-9H-24Z" fill="#ffeab1" stroke="none"/>
+      <path d="M-25-31H8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M7-27h6l6 10H7Z" fill="#c4eff6"/>
+      <rect x="-17" y="-26" width="16" height="10" rx="1.5" fill="#ffd44f"/>
+      <circle cx="24" cy="-12" r="3.5" fill="#fff9b5"/>
+    </g>
+    <g id="coach" stroke="#192f3b" stroke-width="2.5">
+      <circle cx="-14" cy="-4" r="5" fill="#f8ebc5"/><circle cx="14" cy="-4" r="5" fill="#f8ebc5"/>
+      <rect x="-23" y="-31" width="46" height="24" rx="4" fill="#fff2cb"/>
+      <path d="M-22-12H22" stroke="#f65537" stroke-width="5"/>
+      <path d="M-21-31H21" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-17-25H-3V-17H-17ZM3-25H17V-17H3Z" fill="#84d4f2"/>
+    </g>
+  </defs><g transform="translate(142 410) scale(1)"><title>App</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#ca9383"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M25-52V-80H37V-52" fill="#ffebbf"/><path d="M-47-46H47V-7H-47Z" fill="#fff2d2"/><rect x="-39" y="-34" width="19" height="16" rx="2" fill="#ffe4b5"/>
+    <rect x="20" y="-34" width="19" height="16" rx="2" fill="#ffe4b5"/>
+    <path d="M-29-33V-18M29-33V-18M-38-26H-21M21-26H38" stroke-width="2"/>
+    <path d="M-11-7V-25A11 11 0 0 1 11-25V-7Z" fill="#192f3b"/>
+    <path d="M-5-24h10v14H-5z" fill="#f36143" stroke="none"/>
+        <path d="M-57-43-44-71H44L57-43Z" fill="#f36143"/>
+        <path d="M-39-65H36M-47-51H44" stroke="#fff" opacity=".45" stroke-width="2"/>
+        <path d="M-24-42 0-83 24-42Z" fill="#fff5cb"/>
+        <path d="M-27-43 0-85 27-43" stroke-width="5" fill="none"/><circle cy="-57" r="10" fill="#fff9e5"/><path d="M0 -63v6l4 2" fill="none" stroke-width="2.3"/>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-48" y="-147" width="96" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-43" y="-143" width="6" height="30" rx="3" fill="#f36143"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" text-anchor="middle">App</text></g><g transform="translate(446 271) scale(1)"><title>API</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#ca9383"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-14-44L0-97 14-44M-10-60 5-76M10-60-5-76" fill="none"/>
+        <circle cy="-87" r="6" fill="#ff7750"/>
+        <path d="M-14-95q-6 8 0 16M14-95q6 8 0 16M-21-101q-11 14 0 28M21-101q11 14 0 28" fill="none"/>
+        <path d="M-47-46H47V-7H-47Z" fill="#fff2d2"/><rect x="-39" y="-34" width="19" height="16" rx="2" fill="#ffe4b5"/>
+    <rect x="20" y="-34" width="19" height="16" rx="2" fill="#ffe4b5"/>
+    <path d="M-29-33V-18M29-33V-18M-38-26H-21M21-26H38" stroke-width="2"/>
+    <path d="M-11-7V-25A11 11 0 0 1 11-25V-7Z" fill="#192f3b"/>
+    <path d="M-5-24h10v14H-5z" fill="#00a58d" stroke="none"/><path d="M-50-55H50L56-41H-56Z" fill="#00a58d"/>
+    <path d="M-52-39H52" stroke-width="3.5"/><circle cy="-48" r="10" fill="#fff9e5"/><path d="M0 -54v6l4 2" fill="none" stroke-width="2.3"/>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-48" y="-147" width="96" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-43" y="-143" width="6" height="30" rx="3" fill="#00a58d"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" text-anchor="middle">API</text></g><g transform="translate(754 475) scale(1)"><title>DB</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#ca9383"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="translate(0 0) scale(1)"><path d="M-40-23V-14C-40-1 40-1 40-14V-23" fill="#8564d4"/>
+        <path d="M-40-31V-18C-40-4 40-4 40-18V-31" fill="#f3faff"/>
+        <ellipse cy="-31" rx="40" ry="10" fill="#8564d4"/>
+        <path d="M-30-18l5 1M-17-16l3 .5" stroke-width="3"/></g><g transform="translate(0 -20) scale(1)"><path d="M-40-23V-14C-40-1 40-1 40-14V-23" fill="#8564d4"/>
+        <path d="M-40-31V-18C-40-4 40-4 40-18V-31" fill="#f3faff"/>
+        <ellipse cy="-31" rx="40" ry="10" fill="#8564d4"/>
+        <path d="M-30-18l5 1M-17-16l3 .5" stroke-width="3"/></g><g transform="translate(0 -40) scale(1)"><path d="M-40-23V-14C-40-1 40-1 40-14V-23" fill="#8564d4"/>
+        <path d="M-40-31V-18C-40-4 40-4 40-18V-31" fill="#f3faff"/>
+        <ellipse cy="-31" rx="40" ry="10" fill="#8564d4"/>
+        <path d="M-30-18l5 1M-17-16l3 .5" stroke-width="3"/></g>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-48" y="-147" width="96" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-43" y="-143" width="6" height="30" rx="3" fill="#8564d4"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" text-anchor="middle">DB</text></g><g transform="translate(1058 320) scale(1)"><title>Kitchen</title>
+    <ellipse cy="-5" rx="87" ry="18" fill="#ca9383"/>
+    <use xlink:href="#oak" transform="translate(-61 -18) scale(0.77)"/><use xlink:href="#pine" transform="translate(61 -18) scale(0.95)"/>
+    <g stroke="#192f3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M25-52V-80H37V-52" fill="#ffebbf"/><path d="M-47-46H47V-7H-47Z" fill="#fff2d2"/><rect x="-39" y="-34" width="19" height="16" rx="2" fill="#ffe4b5"/>
+    <rect x="20" y="-34" width="19" height="16" rx="2" fill="#ffe4b5"/>
+    <path d="M-29-33V-18M29-33V-18M-38-26H-21M21-26H38" stroke-width="2"/>
+    <path d="M-11-7V-25A11 11 0 0 1 11-25V-7Z" fill="#192f3b"/>
+    <path d="M-5-24h10v14H-5z" fill="#ffac30" stroke="none"/>
+        <path d="M-57-43-44-71H44L57-43Z" fill="#ffac30"/>
+        <path d="M-39-65H36M-47-51H44" stroke="#fff" opacity=".45" stroke-width="2"/>
+        <path d="M-24-42 0-83 24-42Z" fill="#fff5cb"/>
+        <path d="M-27-43 0-85 27-43" stroke-width="5" fill="none"/><circle cy="-57" r="10" fill="#fff9e5"/><path d="M0 -63v6l4 2" fill="none" stroke-width="2.3"/>
+      <rect x="-64" y="-11" width="128" height="13" rx="3" fill="#c59c76"/>
+      <path d="M-58-8H58" stroke="#fff6e3" stroke-width="3"/>
+      <path d="M69-10V-45M65-9H73"/><rect x="61" y="-56" width="16" height="25" rx="6" fill="#192f3b"/>
+      <circle cx="69" cy="-48" r="4.4" fill="#fc6b4d" stroke="none"/>
+      <circle cx="69" cy="-38" r="3.5" fill="#41605e" stroke="none"/>
+    </g><path d="M-8-112 0-103 8-112" fill="#192f3b"/>
+    <rect x="-68" y="-147" width="136" height="38" rx="11" fill="#192f3b"/>
+    <rect x="-63" y="-143" width="6" height="30" rx="3" fill="#ffac30"/>
+    <text x="4" y="-120" font-size="23" fill="#fffef4" textLength="96" lengthAdjust="spacingAndGlyphs" text-anchor="middle">Kitchen</text></g><defs><path id="rail" d="M142 410C258 410 330 271 446 271M446 271C563 271 637 475 754 475M446 271C563 271 637 296 754 296C870 296 942 320 1058 320M65 410h154M369 271h154M677 475h154M981 320h154"/></defs>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#rail" stroke="#192f3b" stroke-width="26" opacity=".29" transform="translate(0 5)"/>
+    <use xlink:href="#rail" stroke="#192f3b" stroke-width="24" /><use xlink:href="#rail" stroke="#a07e65" stroke-width="19" />
+    <use xlink:href="#rail" stroke="#564638" stroke-width="20" stroke-linecap="butt" stroke-dasharray="5 6"/>
+    <use xlink:href="#rail" stroke="#192f3b" stroke-width="12" /><use xlink:href="#rail" stroke="#efe5ce" stroke-width="9" /><use xlink:href="#rail" stroke="#192f3b" stroke-width="5" />
+    </g><style>@media (prefers-reduced-motion:reduce){.ct-play{display:none!important}.ct-print{display:inline!important}}</style>
+    <g class="ct-print"><set attributeName="display" to="none" begin="0s" dur="indefinite"/><path d="M142 410C258 410 330 271 446 271" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g transform="translate(280 351) rotate(-36)"><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g></g><g transform="translate(315 325) rotate(-36)"><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">01 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >App  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >One ramen · key A</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="0" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="32" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"></rect></g></g>
+    <g class="ct-play"><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.1" values="inline;none"/><path d="M142 410C258 410 330 271 446 271" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M91 410H142C258 410 330 271 446 271"
+      rotate="auto" calcMode="linear" keyTimes="0;0.007;0.089;1" keyPoints="0;0;0.86973;0.86973"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M91 410H142C258 410 330 271 446 271"
+      rotate="auto" calcMode="linear" keyTimes="0;0.007;0.089;1" keyPoints="0.13027;0.13027;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">01 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >App  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >One ramen · key A</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="0" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="32" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;113.6;113.6"
+    keyTimes="0;0.1;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.1;0.2" values="none;inline;none"/><path d="M446 271C563 271 637 475 754 475" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.107;0.189;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.107;0.189;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">02 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  DB</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Save A</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="145.6" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.1;0.2;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.2;0.3" values="none;inline;none"/><path d="M754 475C637 475 563 271 446 271" stroke="#7ce6c9" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(-1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M805 475H754C637 475 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.207;0.289;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(-1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M805 475H754C637 475 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.207;0.289;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#7ce6c9"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">03 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >DB  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#7ce6c9" >Order 41</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="227.2" height="5" rx="2" fill="#7ce6c9"/>
+    <rect x="259.2" y="87" width="113.6" height="5" rx="2" fill="#7ce6c9"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.2;0.3;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.3;0.4" values="none;inline;none"/><path d="M446 271C563 271 637 296 754 296C870 296 942 320 1058 320" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(1058 320) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 296 754 296C870 296 942 320 1058 320"
+      rotate="auto" calcMode="linear" keyTimes="0;0.307;0.389;1" keyPoints="0;0;0.92336;0.92336"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 296 754 296C870 296 942 320 1058 320"
+      rotate="auto" calcMode="linear" keyTimes="0;0.307;0.389;1" keyPoints="0.07664;0.07664;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">04 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  Kitchen</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Cook 41</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="340.8" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="372.8" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.3;0.4;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.4;0.5" values="none;inline;none"/><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(142 410) scale(1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/><use xlink:href="#coach" transform="translate(-51 0) scale(1)"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">05 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >App  →  App</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Timed out</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="454.4" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="486.4" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.4;0.5;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.5;0.6" values="none;inline;none"/><path d="M142 410C258 410 330 271 446 271" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M91 410H142C258 410 330 271 446 271"
+      rotate="auto" calcMode="linear" keyTimes="0;0.507;0.589;1" keyPoints="0;0;0.86973;0.86973"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M91 410H142C258 410 330 271 446 271"
+      rotate="auto" calcMode="linear" keyTimes="0;0.507;0.589;1" keyPoints="0.13027;0.13027;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">06 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >App  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Retry with key A</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="568" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="600" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.5;0.6;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.6;0.7" values="none;inline;none"/><path d="M446 271C563 271 637 475 754 475" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.607;0.689;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 475 754 475"
+      rotate="auto" calcMode="linear" keyTimes="0;0.607;0.689;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">07 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  DB</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Insert again</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="681.6" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="713.6" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.6;0.7;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.7;0.8" values="none;inline;none"/><path d="M754 475C637 475 563 271 446 271" stroke="#7ce6c9" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(754 475) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(-1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M805 475H754C637 475 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.707;0.789;1" keyPoints="0;0;0.88166;0.88166"/></g><g><g transform="scale(-1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M805 475H754C637 475 563 271 446 271"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.707;0.789;1" keyPoints="0.11834;0.11834;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#7ce6c9"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">08 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >DB  →  API</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#7ce6c9" >New order</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="795.2" height="5" rx="2" fill="#7ce6c9"/>
+    <rect x="827.2" y="87" width="113.6" height="5" rx="2" fill="#7ce6c9"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.7;0.8;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.8;0.9" values="none;inline;none"/><path d="M446 271C563 271 637 296 754 296C870 296 942 320 1058 320" stroke="#ffce4e" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(1058 320) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 296 754 296C870 296 942 320 1058 320"
+      rotate="auto" calcMode="linear" keyTimes="0;0.807;0.889;1" keyPoints="0;0;0.92336;0.92336"/></g><g><g transform="scale(1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M395 271H446C563 271 637 296 754 296C870 296 942 320 1058 320"
+      rotate="auto" calcMode="linear" keyTimes="0;0.807;0.889;1" keyPoints="0.07664;0.07664;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#ffce4e"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">09 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  Kitchen</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#ffce4e" >Cook again</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="908.8" height="5" rx="2" fill="#ffce4e"/>
+    <rect x="940.8" y="87" width="113.6" height="5" rx="2" fill="#ffce4e"><animate attributeName="width" values="0;0;113.6;113.6"
+    keyTimes="0;0.8;0.9;1" dur="14s" repeatCount="indefinite"/></rect></g></g><g display="none"><animate attributeName="display" calcMode="discrete" dur="14s"
+    repeatCount="indefinite" keyTimes="0;0.9" values="none;inline"/><path d="M446 271C330 271 258 410 142 410" stroke="#7ce6c9" stroke-width="5" stroke-linecap="round" fill="none"/><g transform="translate(142 410) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    <path d="M-12-172H12L0-155Z" fill="#ffca36" stroke="#192f3b" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(446 271) scale(1)"><circle cx="69" cy="-48" r="5" fill="#354a52"/><circle cx="69" cy="-38" r="5" fill="#62ff9e"/>
+    <circle cx="69" cy="-38" r="11" fill="#85ffa5" opacity=".28"/>
+    </g><g><g transform="scale(-1 1)"><use xlink:href="#coach" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M497 271H446C330 271 258 410 142 410"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.907;0.989;1" keyPoints="0;0;0.86973;0.86973"/></g><g><g transform="scale(-1 1)"><use xlink:href="#engine" transform="translate(0 0) scale(1)"/></g><animateMotion dur="14s" repeatCount="indefinite" path="M497 271H446C330 271 258 410 142 410"
+      rotate="auto-reverse" calcMode="linear" keyTimes="0;0.907;0.989;1" keyPoints="0.13027;0.13027;1;1"/></g><g transform="translate(0 560) scale(1)"><rect width="1200" height="105" fill="#192f3b"/>
+    <rect x="32" y="24" width="116" height="46" rx="10" fill="#7ce6c9"/>
+    <text x="90" y="55" font-size="23" fill="#192f3b" textLength="89" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="monospace">10 / 10</text>
+    <text x="174" y="56" font-size="28" fill="#fffbe9" >API  →  App</text>
+    <path d="M542 26V68" stroke="#50707c" stroke-width="2"/>
+    <text x="564" y="56" font-size="26" fill="#7ce6c9" >Order confirmed</text>
+    <rect x="32" y="87" width="1136" height="5" rx="2" fill="#42606a"/>
+    <rect x="32" y="87" width="1022.4" height="5" rx="2" fill="#7ce6c9"/>
+    <rect x="1054.4" y="87" width="113.6" height="5" rx="2" fill="#7ce6c9"><animate attributeName="width" values="0;0;113.6"
+    keyTimes="0;0.9;1" dur="14s" repeatCount="indefinite"/></rect></g></g></g>
+  </svg>

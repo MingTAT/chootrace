@@ -179,3 +179,119 @@ body.present { overflow:hidden }
   .below { margin-top:17px }
   footer { margin-top:18px }
 }
+
+/* Branch controls and the current check travel together, above the map. */
+.intro {margin:21px 0}
+h1 {font-size:clamp(38px,4.4vw,62px)}
+#scenario {gap:14px; justify-content:space-between; flex-wrap:wrap; margin:0 0 17px; padding:11px 14px; background:#f1f2e9; border:1px solid #d3dace; border-radius:15px}
+#switches {gap:11px 18px; flex-wrap:wrap; min-width:0}
+.switch {display:flex; align-items:center; flex-wrap:wrap; gap:7px; font-size:13px; font-weight:700; color:#435852; overflow-wrap:anywhere}
+.switch .group {display:inline-flex; flex-wrap:wrap; gap:2px; background:#e0e5db; padding:3px; border-radius:10px}
+.switch button {font-size:14px; padding:7px 11px; color:#415652; overflow-wrap:anywhere}
+.switch button[aria-pressed=true] {background:#fffefa; color:var(--ink); box-shadow:0 1px 4px #22353530}
+.switch button:disabled {opacity:.35}
+.switch output {min-width:27px;text-align:center;align-self:center; font-variant-numeric:tabular-nums}
+.switch select {padding:6px; border:1px solid #ccd2c8; max-width:100%; border-radius:7px; background:white}
+#signal {display:flex; align-items:center; flex-wrap:wrap; gap:7px; padding:8px 12px; font-size:14px; border:1px solid currentColor; overflow-wrap:anywhere}
+.fail {background:#ffe6d9; color:#9d311d}
+.pass {background:#d6f2e5; color:#0e654a}
+#signal:hover {text-decoration:underline}
+#signal::before,.tag::before {content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor}
+#quiet {margin:auto; padding:35px 20px; color:#fff; text-align:center; font-weight:650; background:var(--ink)}
+#mount[hidden] + #quiet {min-height:240px; width:100%; display:grid; place-items:center}
+.filebar {gap:3px;padding:10px}
+#codeTab {display:inline-flex;align-items:center;gap:5px}
+#stepsTab[aria-pressed=true], #codeTab[aria-pressed=true] {background:var(--ink);color:white}
+#trace {font:inherit; min-height:260px}
+#stepList {position:absolute; inset:0; overflow-y:auto; scrollbar-width:thin; padding:4px 0}
+.hop {width:100%; display:grid; grid-template-columns:31px 1fr auto; align-items:center; column-gap:9px; text-align:left; padding:9px 13px; border-radius:0; border-left:4px solid transparent; font-weight:550; font-size:14px}
+.hop .num {grid-row:1/3; align-self:center; background:#ebefe9; color:#475b5b; text-align:center; font-size:12px; border-radius:7px; padding:6px 3px; font-variant-numeric:tabular-nums}
+.hop .edge {font-size:12px; font-weight:620; color:#516664; overflow-wrap:anywhere; margin-bottom:3px}
+.hop .caption {grid-column:2;grid-row:2;overflow-wrap:anywhere}
+.hop .mark {grid-column:3;grid-row:1/3;font-size:12px;padding:4px 7px;border-radius:8px}
+.hop[aria-current=true] {background:#fff2c1; border-left-color:#eba728}
+.hop[aria-current=true] .num {background:var(--ink);color:white}
+.hop.extra {border-left-color:#ce4f32}
+.hop:focus-visible {outline-offset:-3px}
+#stepList p {padding:19px; font-size:14px}
+#review {margin-top:24px; background:#fffefa; border:1px solid #cad1c6; border-radius:15px; padding:12px 17px}
+.reviewhead {flex-wrap:wrap;gap:8px}
+.reviewhead h2 {font-size:19px;letter-spacing:-.45px}
+.reviewhead div {margin-left:auto;gap:7px}
+.reviewhead button {font-size:13px;border:1px solid #bcc9bf}
+#addCheck {background:#e3efe6; color:#155b47;border-color:#b0ccbd}
+#summary, #scope {font-size:13px; color:#556963}
+#scope {margin-top:10px}
+#results {margin-top:10px; max-height:360px; overflow:auto; scrollbar-width:thin}
+.result {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); align-items:center; gap:7px; padding:6px; border-top:1px solid #dde2d9}
+.result.selected {background:#f3f5ec; border-radius:8px}
+.result button {text-align:left; overflow-wrap:anywhere; font-size:14px}
+.result .routePick {display:flex; align-items:center; gap:10px; font-weight:580; width:100%}
+.routePick strong {flex:1; font-weight:650}
+.routePick small {font-size:12px; white-space:nowrap; color:#4d625e}
+.routePick::before {content:'';flex:none; width:9px;height:9px;border-radius:50%;border:1px solid #96a8a4}
+.selected .routePick::before {background:var(--green); box-shadow:0 0 0 2px #fff,0 0 0 3px var(--green); border-color:var(--green)}
+.checkList {display:grid;gap:5px}
+.checkResult {display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap}
+.checkResult code {font-size:13px; font-weight:600}
+.tag {border-radius:7px;display:inline-flex; align-items:center; gap:6px; padding:5px 8px; font-size:12px; font-weight:650}
+.noRule {font-size:13px; color:#5b6967; padding:8px}
+#results > p {font-size:14px; color:#9d311d; padding:0 5px 10px}
+dialog .modalForm {float:none; display:grid; gap:14px; clear:both; margin:18px 0; font-weight:650; font-size:14px}
+.modalForm select,.modalForm input {border:1px solid #b4c3b7; border-radius:7px; padding:10px; background:white; flex:1; min-width:0}
+.modalForm label {min-width:0}
+#edge {display:block;width:100%;margin-top:6px}
+#savedList {max-height:45vh;overflow:auto}
+#savedList .row {border-top:1px solid var(--rule);padding:6px 0;gap:5px}
+#savedList .row > :first-child {flex:1;text-align:left;min-width:0;overflow-wrap:anywhere}
+#savedList small {display:block;color:#516169;font-weight:500;margin-top:4px}
+#savedList .remove {color:#9d311d}
+@media (max-width:1110px) {
+  .actions {gap:7px}
+  .actions .btn {font-size:13px; padding:8px 11px}
+  .filebar {padding:8px 6px}
+  .filebar button {font-size:13px; padding:7px}
+  .intro p {max-width:430px}
+  .intro {gap:6px}
+  .toolbar button {padding:6px 8px}
+  .hop {padding:8px}
+}
+@media (max-width:860px) {
+  #trace {min-height:305px}
+  .intro p {max-width:none}
+  #scenario {gap:8px; padding:9px}
+  #switches {gap:7px 12px}
+  .switch button {font-size:13px; padding:7px}
+  .result {grid-template-columns:minmax(0,1fr); gap:0}
+  .reviewhead div {margin-left:0}
+  #review {padding:11px}
+  :lang(zh-CN) h1 {font-size:37px}
+}
+@media (max-width:540px) {
+  header nav button.plain {font-size:12px; padding:7px 4px}
+  .routes {justify-content:start;gap:1px}
+  .intro {margin:15px 0;gap:0}
+  h1,:lang(zh-CN) h1 {font-size:clamp(29px,8.55vw,43px)}
+  #scenario {margin-bottom:12px}
+  .actions .btn {font-size:12px; padding:8px 9px}
+  #switches {flex:1 1 100%; justify-content:flex-start}
+  .switch .group {padding:2px}
+  .switch button {font-size:12px; padding:7px 8px}
+  #signal {font-size:13px}
+  .reviewhead {gap:6px}
+  .reviewhead h2 {font-size:17px}
+  .reviewhead div {width:100%}
+  .reviewhead button {flex:1}
+  .checkResult code {font-size:12px}
+  #review {margin-top:16px}
+  #time {display:none}
+  dialog {padding:16px}
+  #routeName {width:0}
+}
+@media (max-width:375px) {
+  .brand {font-size:17px;gap:3px}
+  .brand img {width:25px}
+  .actions .btn {font-size:12px; padding:7px; gap:3px}
+  header nav button.plain {padding:5px 2px}
+  #codeTab svg, #share svg {display:none}
+}

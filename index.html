@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta property="og:title" content="ChooTrace · Your stack, by rail">
-  <meta property="og:description" content="Turn a Mermaid sequence into a tiny working railway. Follow each request and save one animated SVG.">
+  <meta property="og:title" content="ChooTrace · Test your flow, by rail">
+  <meta property="og:description" content="Replay retries and branches. Check how many requests reach each service, then share the path as an animated SVG.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://mingtat.github.io/chootrace/examples/social.png">
   <meta property="og:image:alt" content="An AI assistant, a model, an editor, tests and a user are linked by a miniature railway.">
@@ -12,12 +12,12 @@
   <meta property="og:image:height" content="640">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fffdf5">
-  <meta name="description" content="Turn Mermaid sequences into animated miniature railways. Follow a request one hop at a time and export a script-free SVG for GitHub. No sign-in or uploads.">
+  <meta name="description" content="Test a Mermaid sequence diagram. Switch branches, repeat calls, check message counts and export a script-free railway animation for GitHub.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <title>ChooTrace — Mermaid to animated railway diagrams</title>
+  <title>ChooTrace — Test and replay Mermaid sequences</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css?v=1.0">
-  <script type="module" src="./app.js?v=1.0"></script>
+  <link rel="stylesheet" href="./style.css?v=1.1.0">
+  <script type="module" src="./app.js?v=1.1.0"></script>
 </head>
 <body>
   <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -35,6 +35,7 @@
   <header class="row">
     <a class="brand row" href="./"><img src="./favicon.svg" width="39" height="39" alt="">ChooTrace</a>
     <nav class="row">
+      <button class="plain" id="library" data-t="library">My routes</button>
       <button class="plain" id="language">中文</button>
       <button class="plain" data-t="guide" id="help">Guide</button>
       <a href="https://github.com/MingTAT/chootrace" class="btn dark" target="_blank" rel="noopener noreferrer"><svg><use href="#icon-star"/></svg><span data-t="star">Star on GitHub</span></a>
@@ -43,11 +44,12 @@
   <main>
     <section class="intro row">
       <div>
-        <h1 data-t="title">Your stack, <em>by rail.</em></h1>
-        <p data-t="sub">Paste a Mermaid diagram. Follow the request. Export an animated SVG.</p>
+        <h1 data-t="title">Test your flow, <em>by rail.</em></h1>
+        <p data-t="sub">Switch branches in a Mermaid diagram and catch duplicate calls.</p>
       </div>
       <div class="row actions">
-        <button id="share" data-export class="btn"><svg><use href="#icon-link"/></svg><span data-t="share">Share route</span></button>
+        <button id="bookmark" class="btn" data-t="bookmark">Save</button>
+        <button id="share" data-export class="btn"><svg><use href="#icon-link"/></svg><span data-t="share">Share</span></button>
         <div class="row split">
           <button class="btn gold" id="save" data-export><svg><use href="#icon-get"/></svg><span data-t="save">Download SVG</span></button>
           <button class="btn gold" id="more" data-label="more" aria-label="More exports" popovertarget="exports" data-export><svg><path d="m6 9 6 6 6-6"/></svg></button>
@@ -62,7 +64,9 @@
     </section>
     <div class="toolbar row">
       <div class="row routes" role="group" aria-label="Examples">
-        <button data-example="agent" data-t="agent" aria-pressed="true">AI agent</button>
+        <button data-example="retry" data-t="retry" aria-pressed="true">Double order</button>
+        <button data-example="approval" data-t="approval">Email approval</button>
+        <button data-example="agent" data-t="agent">AI agent</button>
         <button data-example="cache" data-t="cache">Cache miss</button>
         <button data-example="rag">RAG</button>
         <button data-example="deploy" data-t="deploy">CI/CD</button>
@@ -74,9 +78,14 @@
         <button data-theme="midnight"><i></i><span data-t="midnight">Midnight</span></button>
       </div>
     </div>
+    <section id="scenario" class="row" hidden>
+      <div id="switches" class="row"></div>
+      <button id="signal" hidden></button>
+    </section>
     <div class="workspace">
       <section id="preview" class="panel">
         <div id="mount"><noscript>Enable JavaScript or use the command line to render your diagram.</noscript></div>
+        <div id="quiet" hidden data-t="quiet">No messages on this path. Change a choice to run it.</div>
         <div class="row transport">
           <button id="prev" data-label="prev" aria-label="Previous step"><svg><use href="#icon-prev"/></svg></button>
           <button id="toggle" aria-label="Pause"><svg><use href="#icon-pause"/></svg></button>
@@ -91,18 +100,32 @@
       </section>
       <section class="panel editor">
         <div class="row filebar">
-          <svg><use href="#icon-code"/></svg><label for="source">Mermaid</label>
+          <button id="stepsTab" aria-controls="trace" aria-pressed="true" data-t="steps">Steps</button>
+          <button id="codeTab" aria-controls="sheet" aria-pressed="false"><svg><use href="#icon-code"/></svg>Mermaid</button>
           <button id="import" class="plain" data-t="open">Open file</button><input type="file" id="file" accept=".mmd,.mermaid,.txt,.md" hidden>
           <button id="copy" data-label="copy" aria-label="Copy source"><svg><use href="#icon-copy"/></svg></button>
         </div>
-        <div class="sheet">
+        <div class="sheet" id="trace"><div id="stepList"></div></div>
+        <div class="sheet" id="sheet" hidden>
           <div id="linebar" aria-hidden="true"></div>
           <div class="numbers" aria-hidden="true"><div id="lines"></div></div>
-          <textarea id="source" wrap="off" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-describedby="status"></textarea>
+          <textarea id="source" aria-label="Mermaid" wrap="off" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-describedby="status"></textarea>
         </div>
         <div id="status" role="status"></div>
       </section>
     </div>
+    <section id="review">
+      <div class="row reviewhead">
+        <h2 data-t="review">Path checks</h2>
+        <span id="summary"></span>
+        <div class="row">
+          <button id="addCheck" data-t="addCheck">+ Add check</button>
+          <button id="report" data-t="report">Copy report</button>
+        </div>
+      </div>
+      <div id="results"></div>
+      <p id="scope" data-t="scope">Counts come from your diagram. Each path uses the selected repeat count.</p>
+    </section>
     <div class="row below">
       <p data-t="local">Rendered in your browser. No sign-in, uploads or tracking.</p>
       <button id="undo" hidden data-t="undo">Restore previous route</button>
@@ -113,23 +136,48 @@
       <a href="https://github.com/MingTAT/chootrace/issues" data-t="feedback">Report an issue</a>
     </footer>
   </main>
+  <dialog id="checks">
+    <form method="dialog"><button data-t="close" class="btn">Close</button></form>
+    <h2 data-t="newRule">Check a message</h2>
+    <p data-t="checkInfo">Set how many times this arrow may occur on each path. Solid and dashed arrows are counted separately.</p>
+    <form id="ruleForm" class="modalForm">
+      <label><span data-t="arrow">Arrow</span><select id="edge"></select></label>
+      <div class="row"><select id="op" aria-label="Comparison"><option value="&lt;=" data-t="max">At most</option><option value="==" data-t="equal">Exactly</option><option value="&gt;=" data-t="min">At least</option></select>
+      <input id="count" type="number" value="1" min="0" max="120" required aria-label="Count"></div>
+      <button class="btn gold" data-t="applyRule">Add to diagram</button>
+    </form>
+  </dialog>
+  <dialog id="saved">
+    <form method="dialog"><button data-t="close" class="btn">Close</button></form>
+    <h2 data-t="library">My routes</h2>
+    <p data-t="savedInfo">Saved on this device in this browser. Clearing site data removes these copies.</p>
+    <form id="saveForm" class="modalForm">
+      <label for="routeName" data-t="routeName">Name this snapshot</label>
+      <div class="row"><input id="routeName" required maxlength="64" autocomplete="off"><button class="btn gold" data-t="saveCopy">Save a copy</button></div>
+    </form>
+    <div id="savedList"></div>
+  </dialog>
   <dialog id="guide"><form method="dialog"><button data-t="close" class="btn">Close</button></form>
     <h2 data-t="guide">Guide</h2>
-    <p data-t="hint">Each message sends a train. Solid arrows run in gold. Dashed replies run in mint. For a branch, pick one concrete path.</p>
+    <p data-t="hint">Open Mermaid to paste a diagram, or pick an example. Select a branch and set the repeat count. Click a step or a failed check to pause at the relevant message.</p>
     <pre>sequenceDiagram
-  participant C as Client
-  C-&gt;&gt;API: GET /cats
-  API--&gt;&gt;C: 200 OK</pre>
+  %% expect A-&gt;&gt;B &lt;= 1
+  A-&gt;&gt;B: Send
+  opt Retry
+    A-&gt;&gt;B: Send again
+  end</pre>
+    <p data-t="rules">Add check inserts a comment. A check counts matching arrows across the entire run. Put it inside a branch to apply it only to paths that enter that branch. Edit or remove the comment in Mermaid.</p>
+    <p data-t="blocks">Use alt / else / end for alternatives, opt / end for an optional block and loop / end for repetition. Each loop defaults to one pass. Labels are descriptive. All iterations use the same branch.</p>
     <p data-t="flow">Flowcharts play in written order. Directions and node shapes do not control the map.</p>
     <pre>flowchart LR
   UI --&gt;|Search| API --&gt; DB</pre>
-    <p data-t="limits">Up to 8 stations and 40 messages. Leave out loops, notes, subgraphs and styling. Long labels are shortened on the map.</p>
+    <p data-t="limits">Up to 8 stations, 40 messages in source and 120 steps after repeats. Compare up to 64 paths. Parallel blocks, notes, subgraphs and styling are unsupported.</p>
     <p data-t="how">For GitHub, save the SVG as chootrace.svg beside your README, then paste the Markdown below.</p>
     <pre>![Request route](./chootrace.svg)</pre>
     <p data-t="privacy">Share links contain the diagram text. Anyone with the link can read it. Keep private data out of shared links and exported images.</p>
   </dialog>
   <dialog id="sharing"><form method="dialog"><button class="btn" data-t="close">Close</button></form>
-    <h2 data-t="share">Share route</h2><p data-t="privacy"></p>
+    <h2 data-t="share">Share</h2><p data-t="privacy">Links include all branches of your diagram. Remove private information before sharing.</p>
     <input readonly id="shareURL" aria-label="URL"><button class="btn gold" id="copyURL" data-t="copyURL">Copy link</button>
   </dialog>
   <div id="toast" role="status" hidden></div>

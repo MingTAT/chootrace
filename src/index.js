@@ -4,6 +4,8 @@ import { palettes, at, use, valley, ink } from './art.js';
 import { trainDefs, station, signal, textNode, fit, escape } from './stations.js';
 
 export { parse, DiagramError };
+export { markdown, pathName, verdict } from './report.js';
+export { compile, resolve, scenarios, limits } from './parse.js';
 export const themes = Object.keys(palettes);
 const pad = n => String(n).padStart(2, '0');
 const rounded = n => +n.toFixed(5);
@@ -104,12 +106,13 @@ function frame(map, i, timing) {
     repeatCount="indefinite" keyTimes="${times.map(rounded).join(';')}" values="${values.join(';')}"/>${body}</g>`;
 }
 
-export function render(source, { theme='alpine', seconds=2.6, still=false, step=0 } = {}) {
+export function render(source, { theme='alpine', seconds=2.6, still=false, step=0, choices } = {}) {
   if (!themes.includes(theme)) throw new Error('Choose alpine, sakura or midnight.');
   if (!Number.isFinite(seconds) || seconds < .5 || seconds > 20)
     throw new Error('Seconds per step must be between 0.5 and 20.');
-  const map = layout(parse(source));
+  const map = layout(parse(source, { choices }));
   const { width, trips, stops } = map;
+  if (!trips.length) throw new DiagramError(0, 'This path sends no messages. Choose another path to export an image.');
   if (!Number.isInteger(step) || step < 0 || step >= trips.length) throw new Error('Step is outside this diagram.');
   const p = palettes[theme], n = trips.length, dur = rounded(seconds*n);
   const description = trips.map((t,i)=>`${i+1}. ${t.a.name} → ${t.b.name}  ${t.text}`).join('\n');

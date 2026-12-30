@@ -17,7 +17,7 @@ function slots(n) {
 function assign(graph, points) {
   const index = new Map(graph.stops.map((s, i) => [s.id, i]));
   const pairs = new Map();
-  for (const { from, to } of graph.trips) {
+  for (const { from, to } of graph.edges ?? graph.trips) {
     const i = index.get(from), j = index.get(to);
     if (i !== j) pairs.set(Math.min(i, j) * 10 + Math.max(i, j), [i, j]);
   }

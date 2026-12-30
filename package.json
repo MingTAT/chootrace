@@ -1,7 +1,7 @@
 {
   "name": "chootrace",
-  "version": "1.0.0",
-  "description": "Turn a request sequence into an animated miniature railway for your README.",
+  "version": "1.1.0",
+  "description": "Check Mermaid paths, replay retries and export animated railway diagrams.",
   "license": "MIT",
   "repository": "github:MingTAT/chootrace",
   "homepage": "https://mingtat.github.io/chootrace/",
@@ -14,5 +14,5 @@
     "examples": "node scripts/examples.js"
   },
   "engines": { "node": ">=18" },
-  "keywords": ["mermaid", "sequence-diagram", "svg", "animation", "architecture", "readme", "railway"]
+  "keywords": ["mermaid", "sequence-diagram", "svg", "animation", "architecture", "testing", "readme", "railway"]
 }

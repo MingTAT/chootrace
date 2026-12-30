@@ -1,4 +1,4 @@
-import { ink, at, use } from './art.js';
+import { ink, at, use } from './art.js?v=1.1.1';
 
 const colors = ['#f36143','#00a58d','#8564d4','#ffac30','#428bd2','#e46996','#45999b','#ee7d41'];
 

@@ -2,16 +2,16 @@
 
 **让 Mermaid 时序图跑起来。切换分支、模拟重试、检查消息次数，再把选中的路径导出成一张小火车动画。**
 
-[**打开中文版**](https://mingtat.github.io/chootrace/#example=retry-zh&lang=zh) · [English](README.md) · [试试邮件审批](https://mingtat.github.io/chootrace/#example=approval-zh&lang=zh&choices=1)
+[**打开中文版**](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry-zh&lang=zh) · [English](README.md) · [试试邮件审批](https://mingtat.github.io/chootrace/?v=1.1.1#example=approval-zh&lang=zh&choices=1)
 
 手机上只点了一碗拉面，厨房怎么收到了两单？第一单已经送到厨房，手机没等到确认就重试了。接下来要看接口怎么处理同一个单号。
 
-[![第 9 步，重复的下单消息送到厨房。点击打开中文版。](examples/retry.svg)](https://mingtat.github.io/chootrace/#example=retry-zh&lang=zh&choices=1,0&step=9)
+[![第 9 步，重复的下单消息送到厨房。点击打开中文版。](examples/retry.svg)](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry-zh&lang=zh&choices=1,0&step=9)
 
 | 同样重试一次 | 厨房收到的消息 | 检查结果 |
 | --- | ---: | --- |
-| [每次都新建订单](https://mingtat.github.io/chootrace/#example=retry-zh&lang=zh&choices=1,0&step=9) | 2 次 | 第 9 步超出上限 |
-| [复用原单号](https://mingtat.github.io/chootrace/#example=retry-zh&lang=zh&choices=1,1) | 1 次 | 通过 |
+| [每次都新建订单](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry-zh&lang=zh&choices=1,0&step=9) | 2 次 | 第 9 步超出上限 |
+| [复用原单号](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry-zh&lang=zh&choices=1,1) | 1 次 | 通过 |
 
 两种结果来自[同一个文件](examples/retry-zh.mmd)。点「＋」增加重试次数，再切换处理方式。点红色的检查结果，就会停在第一次多发消息的位置。
 
@@ -37,7 +37,7 @@ sequenceDiagram
 
 ## 放进自己的 README
 
-1. [打开编辑器](https://mingtat.github.io/chootrace/)，粘贴下方代码。按方向键逐步查看，或按空格播放和暂停。
+1. [打开编辑器](https://mingtat.github.io/chootrace/?v=1.1.1)，粘贴下方代码。按方向键逐步查看，或按空格播放和暂停。
 2. 选好场景，点击「下载 SVG」，把文件放在 README 同一目录。
 3. 在 README 加入 `![一次查询如何经过缓存和数据库](./chootrace.svg)`。
 

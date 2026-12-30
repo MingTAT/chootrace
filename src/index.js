@@ -1,11 +1,11 @@
-import { parse, DiagramError } from './parse.js';
-import { layout } from './layout.js';
-import { palettes, at, use, valley, ink } from './art.js';
-import { trainDefs, station, signal, textNode, fit, escape } from './stations.js';
+import { parse, DiagramError } from './parse.js?v=1.1.1';
+import { layout } from './layout.js?v=1.1.1';
+import { palettes, at, use, valley, ink } from './art.js?v=1.1.1';
+import { trainDefs, station, signal, textNode, fit, escape } from './stations.js?v=1.1.1';
 
 export { parse, DiagramError };
-export { markdown, pathName, verdict } from './report.js';
-export { compile, resolve, scenarios, limits } from './parse.js';
+export { markdown, pathName, verdict } from './report.js?v=1.1.1';
+export { compile, resolve, scenarios, limits } from './parse.js?v=1.1.1';
 export const themes = Object.keys(palettes);
 const pad = n => String(n).padStart(2, '0');
 const rounded = n => +n.toFixed(5);

@@ -1,7 +1,7 @@
-import { compile, resolve, render, themes } from './src/index.js';
-import { readChoices } from './src/report.js';
-import { workspace } from './workspace.js';
-import { examples } from './examples.js';
+import { compile, resolve, render, themes } from './src/index.js?v=1.1.1';
+import { readChoices } from './src/report.js?v=1.1.1';
+import { workspace } from './workspace.js?v=1.1.1';
+import { examples } from './examples.js?v=1.1.1';
 
 const $ = id => document.getElementById(id);
 const all = selector => [...document.querySelectorAll(selector)];
@@ -395,7 +395,7 @@ $('share').onclick=()=>{
   const name=chosen();
   if (name && examples[name].source===source.value) params.set('example',name);
   else params.set('d',source.value);
-  $('shareURL').value=location.origin+location.pathname+'#'+params;
+  $('shareURL').value=location.origin+location.pathname+'?v=1.1.1#'+params;
   $('sharing').showModal();
   $('shareURL').select();
 };

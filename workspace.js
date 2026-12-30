@@ -1,5 +1,5 @@
-import { scenarios } from './src/parse.js';
-import { edgeName, ruleName, pathName, optionLabel, evidence, verdict, markdown } from './src/report.js';
+import { scenarios } from './src/parse.js?v=1.1.1';
+import { edgeName, ruleName, pathName, optionLabel, evidence, verdict, markdown } from './src/report.js?v=1.1.1';
 
 const $ = id => document.getElementById(id);
 const el = (tag, text = '', cls = '') => {

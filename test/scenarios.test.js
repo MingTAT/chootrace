@@ -143,3 +143,23 @@ test('workspace controls refer to real HTML elements',()=>{
   for (const [,key] of read('workspace.js').matchAll(/\$\('([^']+)'\)/g))
     assert.ok(page.includes('id="'+key+'"'),key);
 });
+
+test('the browser imports a consistent release, including transitive dependencies',()=>{
+  const read = url=>readFileSync(url,'utf8');
+  const root = new URL('../',import.meta.url);
+  const { version } = JSON.parse(read(new URL('package.json',root)));
+  const html=read(new URL('index.html',root));
+  for (const file of ['app.js','style.css']) assert.ok(html.includes(file + '?v=' + version));
+  const visited = new Set();
+  function inspect(file) {
+    if (visited.has(file.href)) return;
+    visited.add(file.href);
+    for (const [,spec] of read(file).matchAll(/(?:import|export)\s+\{[^}]+\}\s+from\s+['"](\.[^'"]+)['"]/g)) {
+      const ref=new URL(spec,file);
+      assert.equal(ref.searchParams.get('v'),version,ref.href);
+      inspect(ref);
+    }
+  }
+  inspect(new URL('app.js',root));
+  assert.ok(visited.size>=8);
+});

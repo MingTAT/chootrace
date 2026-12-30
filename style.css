@@ -295,3 +295,9 @@ dialog .modalForm {float:none; display:grid; gap:14px; clear:both; margin:18px 0
   header nav button.plain {padding:5px 2px}
   #codeTab svg, #share svg {display:none}
 }
+
+#viewReplay {background:#e3f4e9; border:1px solid #b9d7c4; color:#145844; padding:10px 16px; margin:0 0 15px; border-radius:13px; font-size:14px; gap:15px}
+#viewReplay b {margin-left:auto;font-size:20px;line-height:1}
+#viewReplay:hover {background:#d5efdf;text-decoration:none}
+#viewReplay span {font-size:13px}
+@media(max-width:670px) {#viewReplay{display:grid; grid-template-columns:1fr auto; gap:1px; padding:8px 11px}#viewReplay span{grid-row:2;font-size:11px}#viewReplay b{grid-area:1/2/3/3}}

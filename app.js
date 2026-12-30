@@ -1,7 +1,7 @@
-import { compile, resolve, render, themes } from './src/index.js?v=1.1.2';
-import { readChoices } from './src/report.js?v=1.1.2';
-import { workspace } from './workspace.js?v=1.1.2';
-import { examples } from './examples.js?v=1.1.2';
+import { compile, resolve, render, themes } from './src/index.js?v=1.2.0';
+import { readChoices } from './src/report.js?v=1.2.0';
+import { workspace } from './workspace.js?v=1.2.0';
+import { examples } from './examples.js?v=1.2.0';
 
 const $ = id => document.getElementById(id);
 const all = selector => [...document.querySelectorAll(selector)];
@@ -9,7 +9,7 @@ const source = $('source'), preview = $('mount'), seek = $('seek');
 const defaults = new Map(all('[data-t]').map(el=>[el.dataset.t, el.innerHTML]).filter(([,v])=>v));
 const labels = new Map(all('[data-label]').map(el=>[el.dataset.label,el.getAttribute('aria-label')]));
 const zh = {
-  guide:'使用说明', star:'在 GitHub 加星', title:'让流程<em>跑一遍。</em>',
+  runReplay:'导入代码或日志回放', guide:'使用说明', star:'在 GitHub 加星', title:'让流程<em>跑一遍。</em>',
   sub:'切换 Mermaid 分支，模拟超时重试，检查同一条请求发了几次。', share:'分享', save:'下载 SVG',
   bookmark:'保存', library:'我的路线', retry:'重复下单', approval:'邮件审批', steps:'步骤',
   review:'路径检查', addCheck:'+ 添加规则', report:'复制检查报告', scope:'仅统计图中消息。各路径使用当前设置的循环次数。',
@@ -58,6 +58,7 @@ function translate() {
     el.title = lang(labels.get(key),zh[key]);
     el.setAttribute('aria-label',el.title);
   }
+  $('viewReplay').href='./replay.html?v=1.2.0&lang='+lang('en','zh');
   updateStatus();
   toggleLabel();
 }
@@ -407,7 +408,7 @@ $('share').onclick=()=>{
   const name=chosen();
   if (name && examples[name].source===source.value) params.set('example',name);
   else params.set('d',source.value);
-  $('shareURL').value=location.origin+location.pathname+'?v=1.1.2#'+params;
+  $('shareURL').value=location.origin+location.pathname+'?v=1.2.0#'+params;
   $('sharing').showModal();
   $('shareURL').select();
 };

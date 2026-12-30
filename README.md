@@ -1,23 +1,80 @@
 # ChooTrace
 
-**Run a Mermaid sequence diagram, check what happens on each path, and export a tiny railway for your README.**
+**Turn a trace, an AI coding session, or a JavaScript project into a working miniature railway.** Each service is a station. Trains that run at the same time show calls that overlap.
 
-[**Try it in your browser**](https://mingtat.github.io/chootrace/?v=1.1.2) · [中文说明](README.zh-CN.md) · [CLI](#command-line) · [Agent skill](#give-it-to-a-coding-agent)
+[**Open Replay**](https://mingtat.github.io/chootrace/replay.html?v=1.2.0&lang=en) · [Mermaid editor](https://mingtat.github.io/chootrace/?v=1.2.0) · [中文说明](README.zh-CN.md) · [CLI](#command-line) · [Agent skill](#give-it-to-a-coding-agent)
+
+[![Checkout takes 2.4 seconds. Stock and shipping overlap. Payment fails with 503 and the second attempt succeeds. Click to inspect this synthetic trace.](examples/checkout.svg)](https://mingtat.github.io/chootrace/replay.html?v=1.2.0&lang=en&demo=checkout)
+
+This [example trace](examples/checkout.json) ends with HTTP 200. Halfway through, the payments service returned **503**. Click **Errors only** to find the failed call. The animation is a single script-free SVG.
+
+## Replay
+
+| Try it | What to look for |
+| --- | --- |
+| [Payment retry](https://mingtat.github.io/chootrace/replay.html?v=1.2.0&demo=checkout&lang=en) | Two operations start while checkout is still running. The three active spans count as a peak overlap of three. Elapsed time is 2.4 s. |
+| [An agent fixes a failing command](https://mingtat.github.io/chootrace/replay.html?v=1.2.0&demo=agent&lang=en) | Select the failed command, file edit and second command. Compare elapsed intervals and token counts. Both recording examples are synthetic. |
+| [How ChooTrace draws its own trains](https://mingtat.github.io/chootrace/replay.html?v=1.2.0&demo=source&lang=en) | Start at `render`. Click a call to see the source line and follow the called function. This example reads the project's own JS modules. |
+
+### Bring your own run
+
+1. Select **Import a run** or drop a file into the page. Choose a recording if the file includes several. Click any event to pause there.
+2. **Pin baseline** keeps the current totals in the open tab. Load a second capture of the same operation and compare elapsed time, event count, errors and available token counts.
+3. Download the complete Markdown report, export one scene as SVG or open it in the **Mermaid editor** to add path checks. Mermaid preserves start order and duration labels. Use the SVG for simultaneous playback.
+
+| Input | Coverage |
+| --- | --- |
+| OTLP JSON, Jaeger trace JSON | Service-to-service spans, parent relationships, offset, duration and available outcome. |
+| Browser HAR | Host, method, resource type, timing and HTTP status. Paths, headers and bodies are omitted. |
+| Codex exec JSONL, Claude Code stream JSONL, OpenAI Responses JSON | Recognized tool events, outcomes and reported token usage. Raw prompts, commands and results are omitted. A tool request alone does not prove execution. |
+
+If every event has a start and duration, Replay scales the recorded intervals to fit the animation. Elapsed time covers the first start through the last end, including gaps. Nested spans contribute to overlap. Agent intervals may include waiting for a result. Missing timestamps switch playback to event order. **Unknown** means the log does not establish the outcome. Repeated labels alone cannot prove a retry.
+
+Local captures and folders stay in your browser. No account, API key or runtime dependencies. Review service, host, file and function names before sharing. Opening the diagram editor puts the displayed Mermaid in the new URL fragment. One import supports up to 16 MiB and 10,000 events. Scenes split at 40 events or 8 stations.
+
+### Explore code
+
+Choose **Explore code**, paste a public GitHub repository URL or select a source folder, then choose an entry function. Public reads use GitHub's API and raw files at a single commit. GitHub rate limits apply. The folder option works with your own checkouts.
+
+The lightweight JS/TS index follows resolvable direct calls from top-level named functions and arrows, including relative module imports. It reads up to 48 files (256 KiB each, 2 MiB total), expanding up to 8 functions and 40 calls per view. Shared helpers expand once. Dynamic dispatch, callbacks, indirect imports and runtime branch choices can be missed. No project code is executed. Use a recording to verify what actually ran.
+
+### Terminal
+
+From a checkout with Node 18 or newer, try the included examples.
+
+```sh
+node cli.js --replay examples/checkout.json --theme midnight -o checkout.svg
+node cli.js --replay examples/agent-run.jsonl --format report -o session.md
+node cli.js --code ./src --list
+node cli.js --code ./src --entry render --format mermaid -o render.mmd
+node cli.js --code https://github.com/MingTAT/chootrace --entry render -o render.svg
+```
+
+To inspect a Codex run, save the event stream locally and keep the raw log out of version control.
+
+```sh
+codex exec --json "Summarize this project" > session.jsonl
+node cli.js --replay session.jsonl --format report
+```
+
+Use `--list` to discover recording numbers or entry IDs. Select a 1-based `--record N` or `--scene N`. SVG and Mermaid need a scene if the capture spans several. `--format report` and `--format json` cover the selected recording. Add `--fail-on-error` to exit 2 on a recorded error. A processing failure exits 1.
+
+## Test a Mermaid sequence
 
 You order one bowl of ramen. The kitchen gets the order, but your phone times out and retries. How many bowls will they make?
 
-[![A phone retries after the kitchen has already received order 41. A second order reaches the kitchen at step 9.](./examples/retry.svg)](https://mingtat.github.io/chootrace/?v=1.1.2#example=retry&lang=en&choices=1,0&step=9)
+[![A phone retries after the kitchen has already received order 41. A second order reaches the kitchen at step 9.](./examples/retry.svg)](https://mingtat.github.io/chootrace/?v=1.2.0#example=retry&lang=en&choices=1,0&step=9)
 
 | Same request, one retry | Messages to the kitchen | Check |
 | --- | ---: | --- |
-| [Create another order](https://mingtat.github.io/chootrace/?v=1.1.2#example=retry&lang=en&choices=1,0&step=9) | 2 | Fails at step 9 |
-| [Reuse the key](https://mingtat.github.io/chootrace/?v=1.1.2#example=retry&lang=en&choices=1,1) | 1 | Passes |
+| [Create another order](https://mingtat.github.io/chootrace/?v=1.2.0#example=retry&lang=en&choices=1,0&step=9) | 2 | Fails at step 9 |
+| [Reuse the key](https://mingtat.github.io/chootrace/?v=1.2.0#example=retry&lang=en&choices=1,1) | 1 | Passes |
 
 Both paths come from [one Mermaid file](examples/retry.mmd). Change the retry count, switch paths, or click a failed check to jump to the first extra message. The animation above is one SVG with no scripts or external assets.
 
 ## Check your own diagram
 
-Open **Mermaid** in the [editor](https://mingtat.github.io/chootrace/?v=1.1.2), paste a sequence, then choose **Add check**. ChooTrace adds a comment that travels with the diagram.
+Open **Mermaid** in the [editor](https://mingtat.github.io/chootrace/?v=1.2.0), paste a sequence, then choose **Add check**. ChooTrace adds a comment that travels with the diagram.
 
 ```mermaid
 sequenceDiagram
@@ -31,13 +88,13 @@ sequenceDiagram
 ```
 
 - **Follow a decision.** Use `alt` / `else`, `opt` and `loop`. The controls select a path without editing the source. Labels describe decisions. ChooTrace doesn't evaluate expressions.
-- **Count a message.** Use participant IDs and `->>` for solid arrows or `-->>` for dashed arrows. Checks support `<=`, `==` and `>=`. They count the matching arrow across the entire run, regardless of its caption. A check placed inside a branch applies only to runs entering it. [Try email approval](https://mingtat.github.io/chootrace/?v=1.1.2#example=approval&lang=en&choices=1) to compare one send with zero sends.
+- **Count a message.** Use participant IDs and `->>` for solid arrows or `-->>` for dashed arrows. Checks support `<=`, `==` and `>=`. They count the matching arrow across the entire run, regardless of its caption. A check placed inside a branch applies only to runs entering it. [Try email approval](https://mingtat.github.io/chootrace/?v=1.2.0#example=approval&lang=en&choices=1) to compare one send with zero sends.
 - **Review the change.** Copy a Markdown report for a pull request. Results describe the messages in your diagram. They cannot tell you what a live service actually did.
 - **Revisit a path.** Save named copies under **My routes** in this browser. Clearing site data removes them. Download the Mermaid file for a portable copy. Pause and share to open the same step, choices, speed and theme.
 
 ## Put one in your README
 
-1. [Paste a sequence](https://mingtat.github.io/chootrace/?v=1.1.2) or open a file. Use **←** / **→** to inspect a single hop.
+1. [Paste a sequence](https://mingtat.github.io/chootrace/?v=1.2.0) or open a file. Use **←** / **→** to inspect a single hop.
 2. Choose a landscape and download the SVG. Place it next to your README.
 3. Add an image with a useful description of your route.
 

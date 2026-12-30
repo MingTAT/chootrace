@@ -1,14 +1,14 @@
 {
   "name": "chootrace",
-  "version": "1.1.2",
-  "description": "Check Mermaid paths, replay retries and export animated railway diagrams.",
+  "version": "1.2.0",
+  "description": "Replay traces, agent logs, JS calls and Mermaid paths as animated railway diagrams.",
   "license": "MIT",
   "repository": "github:MingTAT/chootrace",
   "homepage": "https://mingtat.github.io/chootrace/",
   "type": "module",
   "exports": "./src/index.js",
   "bin": { "chootrace": "cli.js" },
-  "files": ["src", "cli.js", "examples/*.mmd"],
+  "files": ["src", "cli.js", "examples/*.mmd", "examples/*.json", "examples/*.jsonl"],
   "scripts": {
     "test": "node --test",
     "examples": "node scripts/examples.js"

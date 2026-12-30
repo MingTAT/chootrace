@@ -1,0 +1,207 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "Checkout"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "example"
+          },
+          "spans": [
+            {
+              "traceId": "abcd1111111111111111111111111111",
+              "spanId": "0000000000000001",
+              "name": "checkout",
+              "kind": 2,
+              "startTimeUnixNano": "1780000000000000000",
+              "endTimeUnixNano": "1780000002400000000",
+              "status": {
+                "code": 1
+              },
+              "attributes": [
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "Stock"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "example"
+          },
+          "spans": [
+            {
+              "traceId": "abcd1111111111111111111111111111",
+              "spanId": "0000000000000002",
+              "name": "hold-items",
+              "kind": 2,
+              "startTimeUnixNano": "1780000000060000000",
+              "endTimeUnixNano": "1780000000710000000",
+              "status": {
+                "code": 1
+              },
+              "attributes": [
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ],
+              "parentSpanId": "0000000000000001"
+            },
+            {
+              "traceId": "abcd1111111111111111111111111111",
+              "spanId": "0000000000000006",
+              "name": "confirm",
+              "kind": 2,
+              "startTimeUnixNano": "1780000002150000000",
+              "endTimeUnixNano": "1780000002330000000",
+              "status": {
+                "code": 1
+              },
+              "attributes": [
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ],
+              "parentSpanId": "0000000000000001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "Shipping"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "example"
+          },
+          "spans": [
+            {
+              "traceId": "abcd1111111111111111111111111111",
+              "spanId": "0000000000000003",
+              "name": "get-rates",
+              "kind": 2,
+              "startTimeUnixNano": "1780000000085000000",
+              "endTimeUnixNano": "1780000000605000000",
+              "status": {
+                "code": 1
+              },
+              "attributes": [
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ],
+              "parentSpanId": "0000000000000001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "Payments"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "example"
+          },
+          "spans": [
+            {
+              "traceId": "abcd1111111111111111111111111111",
+              "spanId": "0000000000000004",
+              "name": "authorize",
+              "kind": 2,
+              "startTimeUnixNano": "1780000000780000000",
+              "endTimeUnixNano": "1780000001490000000",
+              "status": {
+                "code": 2
+              },
+              "attributes": [
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "503"
+                  }
+                }
+              ],
+              "parentSpanId": "0000000000000001"
+            },
+            {
+              "traceId": "abcd1111111111111111111111111111",
+              "spanId": "0000000000000005",
+              "name": "authorize",
+              "kind": 2,
+              "startTimeUnixNano": "1780000001640000000",
+              "endTimeUnixNano": "1780000002130000000",
+              "status": {
+                "code": 1
+              },
+              "attributes": [
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ],
+              "parentSpanId": "0000000000000001"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

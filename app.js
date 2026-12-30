@@ -1,7 +1,7 @@
-import { compile, resolve, render, themes } from './src/index.js?v=1.1.1';
-import { readChoices } from './src/report.js?v=1.1.1';
-import { workspace } from './workspace.js?v=1.1.1';
-import { examples } from './examples.js?v=1.1.1';
+import { compile, resolve, render, themes } from './src/index.js?v=1.1.2';
+import { readChoices } from './src/report.js?v=1.1.2';
+import { workspace } from './workspace.js?v=1.1.2';
+import { examples } from './examples.js?v=1.1.2';
 
 const $ = id => document.getElementById(id);
 const all = selector => [...document.querySelectorAll(selector)];
@@ -86,9 +86,15 @@ function toggleLabel() {
   $('toggle').title = label;
   $('toggle').querySelector('use').setAttribute('href',playing?'#icon-pause':'#icon-play');
 }
-function sync() {
+// During the initial document load a paused SVG can paint the requested
+// frame before getCurrentTime() catches up. Use the exact seek target then.
+function seekTo(target) {
+  svg.setCurrentTime(target);
+  sync(target);
+}
+function sync(target) {
   if (!svg || !valid) return;
-  const now = Math.max(0,svg.getCurrentTime() % duration);
+  const now = Math.max(0,(target ?? svg.getCurrentTime()) % duration);
   const index = Math.min(graph.trips.length-1, Math.floor(now/seconds));
   if (step!==index) {
     step = index;
@@ -119,8 +125,7 @@ function jump(delta) {
   if (!valid) return;
   setPlaying(false);
   const n = graph.trips.length;
-  svg.setCurrentTime(((step+delta+n)%n+.48)*seconds);
-  sync();
+  seekTo(((step+delta+n)%n+.48)*seconds);
 }
 function build(progress = 0) {
   cancelAnimationFrame(animation);
@@ -136,6 +141,7 @@ function build(progress = 0) {
     svgText = active ? render(source.value,{theme,seconds,choices}) : '';
     step = -1;
     duration = graph.trips.length*seconds;
+    const start = duration*Math.min(.99999,Math.max(0,progress));
     if (active) {
       const xml = new DOMParser().parseFromString(svgText,'image/svg+xml');
       if (xml.querySelector('parsererror')) throw new Error('Could not render SVG');
@@ -145,7 +151,7 @@ function build(progress = 0) {
       preview.replaceChildren(live);
       svg = live;
       svg.pauseAnimations();
-      svg.setCurrentTime(duration*Math.min(.99999,Math.max(0,progress)));
+      svg.setCurrentTime(start);
     } else {
       svg = null;
       preview.replaceChildren();
@@ -160,6 +166,7 @@ function build(progress = 0) {
     $('status').className='';
     updateStatus();
     setPlaying(playing);
+    if (active && !playing) sync(start);
   } catch (e) {
     $('review').hidden = $('scenario').hidden = true;
     $('status').className='error';
@@ -259,11 +266,17 @@ async function png() {
 function jumpTo(index) {
   if (!valid) return;
   setPlaying(false);
-  svg.setCurrentTime((index+.48)*seconds);
-  sync();
+  seekTo((index+.48)*seconds);
 }
 const ui=workspace({
   lang, copy, notify, jumpTo,
+  showLine() {
+    if (!valid) return;
+    const line=graph.trips[step].line;
+    const style=getComputedStyle(source);
+    source.scrollTop=Math.max(0,parseFloat(style.paddingTop)+(line-.5)*parseFloat(style.lineHeight)-source.clientHeight/2);
+    highlight(false);
+  },
   choose(next,index,changed) {
     // Invalid repeat counts leave all the controls usable.
     let route;
@@ -351,8 +364,7 @@ $('next').onclick=()=>jump(1);
 seek.oninput=()=>{
   const target = Math.min(.99999,Number(seek.value)/1000);
   setPlaying(false);
-  svg.setCurrentTime(duration*target);
-  sync();
+  seekTo(duration*target);
 };
 $('speed').onchange=()=>{
   const p=position();
@@ -395,7 +407,7 @@ $('share').onclick=()=>{
   const name=chosen();
   if (name && examples[name].source===source.value) params.set('example',name);
   else params.set('d',source.value);
-  $('shareURL').value=location.origin+location.pathname+'?v=1.1.1#'+params;
+  $('shareURL').value=location.origin+location.pathname+'?v=1.1.2#'+params;
   $('sharing').showModal();
   $('shareURL').select();
 };

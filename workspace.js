@@ -1,5 +1,5 @@
-import { scenarios } from './src/parse.js?v=1.1.1';
-import { edgeName, ruleName, pathName, optionLabel, evidence, verdict, markdown } from './src/report.js?v=1.1.1';
+import { scenarios } from './src/parse.js?v=1.1.2';
+import { edgeName, ruleName, pathName, optionLabel, evidence, verdict, markdown } from './src/report.js?v=1.1.2';
 
 const $ = id => document.getElementById(id);
 const el = (tag, text = '', cls = '') => {
@@ -15,7 +15,7 @@ function button(label, onClick, cls) {
   return b;
 }
 
-export function workspace({lang, jumpTo, choose, copy, addRule, openRoute, saveRoute, notify}) {
+export function workspace({lang, jumpTo, choose, copy, addRule, openRoute, saveRoute, notify, showLine}) {
   const zh = () => document.documentElement.lang === 'zh-CN';
   let runs = [], edges = [], rows = [], highlighted;
   function tab(code) {
@@ -23,7 +23,7 @@ export function workspace({lang, jumpTo, choose, copy, addRule, openRoute, saveR
     $('trace').hidden = code;
     $('stepsTab').setAttribute('aria-pressed', !code);
     $('codeTab').setAttribute('aria-pressed', code);
-    if (code) $('source').focus({preventScroll:true});
+    if (code) { $('source').focus({preventScroll:true}); showLine(); }
     else if (highlighted) reveal(highlighted);
   }
   $('stepsTab').onclick = () => tab(false);

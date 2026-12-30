@@ -2,22 +2,22 @@
 
 **Run a Mermaid sequence diagram, check what happens on each path, and export a tiny railway for your README.**
 
-[**Try it in your browser**](https://mingtat.github.io/chootrace/?v=1.1.1) · [中文说明](README.zh-CN.md) · [CLI](#command-line) · [Agent skill](#give-it-to-a-coding-agent)
+[**Try it in your browser**](https://mingtat.github.io/chootrace/?v=1.1.2) · [中文说明](README.zh-CN.md) · [CLI](#command-line) · [Agent skill](#give-it-to-a-coding-agent)
 
 You order one bowl of ramen. The kitchen gets the order, but your phone times out and retries. How many bowls will they make?
 
-[![A phone retries after the kitchen has already received order 41. A second order reaches the kitchen at step 9.](./examples/retry.svg)](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry&lang=en&choices=1,0&step=9)
+[![A phone retries after the kitchen has already received order 41. A second order reaches the kitchen at step 9.](./examples/retry.svg)](https://mingtat.github.io/chootrace/?v=1.1.2#example=retry&lang=en&choices=1,0&step=9)
 
 | Same request, one retry | Messages to the kitchen | Check |
 | --- | ---: | --- |
-| [Create another order](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry&lang=en&choices=1,0&step=9) | 2 | Fails at step 9 |
-| [Reuse the key](https://mingtat.github.io/chootrace/?v=1.1.1#example=retry&lang=en&choices=1,1) | 1 | Passes |
+| [Create another order](https://mingtat.github.io/chootrace/?v=1.1.2#example=retry&lang=en&choices=1,0&step=9) | 2 | Fails at step 9 |
+| [Reuse the key](https://mingtat.github.io/chootrace/?v=1.1.2#example=retry&lang=en&choices=1,1) | 1 | Passes |
 
 Both paths come from [one Mermaid file](examples/retry.mmd). Change the retry count, switch paths, or click a failed check to jump to the first extra message. The animation above is one SVG with no scripts or external assets.
 
 ## Check your own diagram
 
-Open **Mermaid** in the [editor](https://mingtat.github.io/chootrace/?v=1.1.1), paste a sequence, then choose **Add check**. ChooTrace adds a comment that travels with the diagram.
+Open **Mermaid** in the [editor](https://mingtat.github.io/chootrace/?v=1.1.2), paste a sequence, then choose **Add check**. ChooTrace adds a comment that travels with the diagram.
 
 ```mermaid
 sequenceDiagram
@@ -31,13 +31,13 @@ sequenceDiagram
 ```
 
 - **Follow a decision.** Use `alt` / `else`, `opt` and `loop`. The controls select a path without editing the source. Labels describe decisions. ChooTrace doesn't evaluate expressions.
-- **Count a message.** Use participant IDs and `->>` for solid arrows or `-->>` for dashed arrows. Checks support `<=`, `==` and `>=`. They count the matching arrow across the entire run, regardless of its caption. A check placed inside a branch applies only to runs entering it. [Try email approval](https://mingtat.github.io/chootrace/?v=1.1.1#example=approval&lang=en&choices=1) to compare one send with zero sends.
+- **Count a message.** Use participant IDs and `->>` for solid arrows or `-->>` for dashed arrows. Checks support `<=`, `==` and `>=`. They count the matching arrow across the entire run, regardless of its caption. A check placed inside a branch applies only to runs entering it. [Try email approval](https://mingtat.github.io/chootrace/?v=1.1.2#example=approval&lang=en&choices=1) to compare one send with zero sends.
 - **Review the change.** Copy a Markdown report for a pull request. Results describe the messages in your diagram. They cannot tell you what a live service actually did.
 - **Revisit a path.** Save named copies under **My routes** in this browser. Clearing site data removes them. Download the Mermaid file for a portable copy. Pause and share to open the same step, choices, speed and theme.
 
 ## Put one in your README
 
-1. [Paste a sequence](https://mingtat.github.io/chootrace/?v=1.1.1) or open a file. Use **←** / **→** to inspect a single hop.
+1. [Paste a sequence](https://mingtat.github.io/chootrace/?v=1.1.2) or open a file. Use **←** / **→** to inspect a single hop.
 2. Choose a landscape and download the SVG. Place it next to your README.
 3. Add an image with a useful description of your route.
 
